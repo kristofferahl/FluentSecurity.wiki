@@ -9,6 +9,8 @@ Fluent Security uses a naming convention to locate the correct policy violation 
 
 So if you want to create a handler for your "*LocalOnlyPolicy*" the name of the handler must be "*LocalOnlyPolicyViolationHandler*". If you want a handler for the "*DenyAnonymousAccessPolicy*" you must name it "*DenyAnonymousAccessPolicyViolationHandler*".
 
+If you don't like this convention you can create your very own policy violation handler selector by implementing the *IPolicyViolationHandlerSelector* interface and register it in your IoC-container. 
+
 ### Example policy violation handler
 	public class LocalOnlyPolicyViolationHandler : IPolicyViolationHandler
 	{
