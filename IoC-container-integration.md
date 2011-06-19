@@ -13,5 +13,5 @@ There's two options for registering your IoC-container with Fluent Security. You
 ### Option 1 - Func\<Type,IEnumerable\<object>>
 `ResolveServicesUsing(Func\<Type,IEnumerable\<object>> servicesLocator)`
 
-### Option 1 - ISecurityServiceLocator
+### Option 2 - ISecurityServiceLocator
 `ResolveServicesUsing(ISecurityServiceLocator servicesLocator)`
