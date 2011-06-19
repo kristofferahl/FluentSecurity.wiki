@@ -12,3 +12,27 @@ Create a class and implement the IPolicyViolationHandler interface. There's real
 			return new HttpUnauthorizedResult(exception.Message);
 		}
 	}
+
+## Registering your policy violation handlers
+To get Fluent Security to use your custom violation handlers you need to register them. At this time, the only way to do this is by using an IoC-container. Here's the steps you need to take:
+
+### 1. Register the violation handlers in your container
+Below is an example of registering all violation handlers in the calling assembly using [StructureMap](http://structuremap.net/structuremap/).
+
+	public class WebRegistry : Registry
+	{
+		public WebRegistry()
+		{
+			Scan(scan =>
+			{
+				scan.TheCallingAssembly();
+				scan.AddAllTypesOf<IPolicyViolationHandler>();
+			});
+		}
+	}
+
+### 2. Register your IoC-container in Fluent Security
+You register your IoC-container by telling Fluent Security where to resolve instances from. Again, below is an example using StructureMap:
+
+	configuration.ResolveServicesUsing(type => ObjectFactory.GetAllInstances(type).Cast<object>());
+
