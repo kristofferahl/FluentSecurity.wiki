@@ -44,6 +44,7 @@ You register your IoC-container by telling Fluent Security where to resolve inst
 	configuration.ResolveServicesUsing(type => ObjectFactory.GetAllInstances(type).Cast<object>());
 
 That's it! Fluent Security will now use the appropriate violation handler when a policy violation occurs.
+Read more about [using Fluent Security with an IoC container](/kristofferahl/FluentSecurity/wiki/IoC-container-integration).
 
 ## Gotcha's
 * Fluent Security uses a naming convention to locate the correct policy violation handler. See "Naming your handler".
