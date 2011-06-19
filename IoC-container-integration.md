@@ -22,5 +22,17 @@ Here's what it would look like using the [Common Service Locator](http://commons
 		...
 	});
 
+In this case, whenever Fluent Security needs an instance it will ask your container for that instance. If your container returns no instances, Fluent Security will fall back to using the default instances registered in the internal container. If your container returns multiple instances for a requested type, Fluent Security will select the first one. There's two ways you can ensure that Fluent Security gets the correct instance. 1) Make sure your instances are returned in the correct order. 2) Use the following overload of ResolveServicesUsing.
+
+	SecurityConfigurator.Configure(configuration =>
+	{
+		...
+		configuration.ResolveServicesUsing(
+			ServiceLocator.Current.GetAllInstances,
+			ServiceLocator.Current.GetInstance
+			);
+		...
+	});
+
 ### Option 2 - ISecurityServiceLocator
 `ResolveServicesUsing(ISecurityServiceLocator servicesLocator)`
