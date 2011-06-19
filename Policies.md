@@ -1,0 +1,34 @@
+# Policies
+
+Fluent Security provides a small set of policies that should be enough for the basic scenarios.
+
+## Built in policies
+
+### DenyAnonymousAccessPolicy
+The user must be authenticated. Requires no specific role.
+
+### DenyAuthenticatedAccessPolicy
+The user must be anonymous.
+
+### RequireRolePolicy
+The user must be authenticated with one or more of the specified roles.
+
+### IgnorePolicy
+All users are allowed.
+
+## Custom policies
+If needed, you can create your own policies by implementing the interface ISecurityPolicy. You can then add the policy to your configuration like this:
+`configuration.For<SomeController>().AddPolicy(new MyCustomPolicy());`
+
+### LocalOnlyPolicy example
+Here's an example of a policy that could be used to limit access to a controller to local requests.
+
+	public class LocalOnlyPolicy : ISecurityPolicy
+	{
+		public PolicyResult Enforce(ISecurityContext context)
+		{
+			return HttpContext.Current.Request.IsLocal ?
+				PolicyResult.CreateSuccessResult(this) :
+				PolicyResult.CreateFailureResult(this, "Access denied!");
+		}
+	}
