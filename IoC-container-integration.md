@@ -34,7 +34,7 @@ In this case, whenever Fluent Security needs an instance it will ask your contai
 		...
 	});
 
-Here's where it gets a bit tricky. If you are fine with registering everything Fluent Security needs in your container, this should work well. But if you want to rely on the default of the framework you IoC-container must not throw an exception when you request an instance that isn't registered in your container. Most IoC-containers has a method that is intended for this. In StructureMap it is called TryGetInstance. Here's what it could look like using StructureMap:
+Here's where it gets a bit tricky. If you are fine with registering everything Fluent Security needs in your container, this should work well. But if you want to rely on the defaults of the framework your IoC-container must not throw an exception when you request an instance that isn't registered. Most IoC-containers have a method that is intended for this. In StructureMap it is called TryGetInstance and using it would look something like this:
 
 	SecurityConfigurator.Configure(configuration =>
 	{
