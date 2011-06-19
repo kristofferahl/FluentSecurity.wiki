@@ -36,3 +36,5 @@ You register your IoC-container by telling Fluent Security where to resolve inst
 
 	configuration.ResolveServicesUsing(type => ObjectFactory.GetAllInstances(type).Cast<object>());
 
+## Gotcha's
+Don't forget to bootstrap your IoC-container before trying to use it in Fluent Security.
