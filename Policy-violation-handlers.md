@@ -4,6 +4,11 @@ When a policy is violated, Fluent Security will throw a PolicyViolationException
 ## Creating a policy violation handler
 Create a class and implement the IPolicyViolationHandler interface. There's really not much you have to do. The only requirement is that you return an ActionResult of some kind. Any class inheriting from ActionResult can be returned so HttpUnauthorizedResult, JsonResult, RedirectResult and ViewResult will all work. More about ActionResult's can be found here: http://msdn.microsoft.com/en-us/library/system.web.mvc.actionresult.aspx
 
+### Naming your handler
+Fluent Security uses a naming convention to locate the correct policy violation handler. Name your handler according to this format: <Policy>ViolationHandler.
+
+So if you want to create a handler for your "LocalOnlyPolicy" the name of the handler must be "LocalOnlyPolicyViolationHandler". If you want a handler for the "DenyAnonymousAccessPolicy" you must name it "DenyAnonymousAccessPolicyViolationHandler".
+
 ### Example policy violation handler
 	public class LocalOnlyPolicyViolationHandler : IPolicyViolationHandler
 	{
@@ -39,5 +44,5 @@ You register your IoC-container by telling Fluent Security where to resolve inst
 That's it! Fluent Security will now use the appropriate violation handler when a policy violation occurs.
 
 ## Gotcha's
-* Fluent Security uses a naming convention to locate the correct policy violation handler.
+* Fluent Security uses a naming convention to locate the correct policy violation handler. See "Naming your handler".
 * Don't forget to bootstrap your IoC-container before trying to use it in Fluent Security.
