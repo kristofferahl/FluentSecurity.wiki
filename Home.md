@@ -1,4 +1,4 @@
-Welcome to the Fluent Security wiki!
+# Documentation
 
 If you are new to Fluent Security, you can find the [getting started guide](http://www.fluentsecurity.net/getting-started) on the [Fluent Security website](http://www.fluentsecurity.net/).
 
