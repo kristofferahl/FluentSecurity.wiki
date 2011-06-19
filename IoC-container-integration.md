@@ -72,3 +72,8 @@ Here's what it would look like using the above service locator class:
 		configuration.ResolveServicesUsing(new FluentSecurityServiceLocator());
 		...
 	});
+
+This approach can be a good way for you to explore what Fluent Security does under the cover and what types you can replace with your own implementations.
+
+## Gotcha's
+* If you implement ISecurityServiceLocator, you must implement both methods fully!
