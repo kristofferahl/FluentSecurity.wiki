@@ -47,4 +47,19 @@ Here's where it gets a bit tricky. If you are fine with registering everything F
 	});
 
 ### Option 2 - ISecurityServiceLocator
-`ResolveServicesUsing(ISecurityServiceLocator servicesLocator)`
+If you don't like the feel of using Func or simple want more control, you can create your own ISecurityServiceLocator and pass that instance to ResolveServicesUsing. `ResolveServicesUsing(ISecurityServiceLocator servicesLocator)`
+
+Here's an example of a service locator using StructureMap:
+
+	public class FluentSecurityServiceLocator : ISecurityServiceLocator
+	{
+		public object Resolve(Type typeToResolve)
+		{
+			return ObjectFactory.TryGetInstance(typeToResolve);
+		}
+
+		public IEnumerable<object> ResolveAll(Type typeToResolve)
+		{
+			return ObjectFactory.GetAllInstances(typeToResolve).Cast<object>();
+		}
+	}
