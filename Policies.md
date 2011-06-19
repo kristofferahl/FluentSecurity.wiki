@@ -32,3 +32,6 @@ Here's an example of a policy that could be used to limit access to a controller
 				PolicyResult.CreateFailureResult(this, "Access denied!");
 		}
 	}
+
+## Gotcha's
+At this point in time we won't cache policy results, meaning that you should be careful what you put in your policies. It is probably not a good idea to do lots of database calls in here. In the standard scenario you can expect a single call per request. Caching of results will be added in an upcoming release of Fluent Security.
