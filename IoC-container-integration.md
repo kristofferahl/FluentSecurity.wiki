@@ -63,3 +63,12 @@ Here's an example of a service locator using StructureMap:
 			return ObjectFactory.GetAllInstances(typeToResolve).Cast<object>();
 		}
 	}
+
+Here's what it would look like using the above service locator class:
+
+	SecurityConfigurator.Configure(configuration =>
+	{
+		...
+		configuration.ResolveServicesUsing(new FluentSecurityServiceLocator());
+		...
+	});
