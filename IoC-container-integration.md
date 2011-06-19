@@ -9,3 +9,7 @@ More features will be added over time, including support for dependency injectio
 
 ## Setting up IoC container integration
 There's two options for registering your IoC-container with Fluent Security. You can choose to provide an instance that implements the ISecurityServiceLocator interface or simply pass in a `System.Func<Type,IEnumerable<object>>` to *ResolveServicesUsing*.
+
+### ResolveServicesUsing(Func\<Type,IEnumerable\<object>> servicesLocator)
+
+### ResolveServicesUsing(ISecurityServiceLocator servicesLocator)
