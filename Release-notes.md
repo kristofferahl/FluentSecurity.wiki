@@ -7,3 +7,4 @@
  * Assembly containing type (ForAllControllersInAssemblyContainingType)
 
 ## Fluent Security 1.0
+See documentation
