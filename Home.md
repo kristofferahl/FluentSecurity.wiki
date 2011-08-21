@@ -8,3 +8,6 @@ If you are new to Fluent Security, you can find the [getting started guide](http
 
 ## Release notes
 * [Release notes for Fluent Security](/kristofferahl/FluentSecurity/wiki/Release-notes)
+
+## Resources
+[Resources for Fluent Security](/kristofferahl/FluentSecurity/wiki/Resources)
