@@ -10,4 +10,7 @@ If you are new to Fluent Security, you can find the [getting started guide](http
 [Release notes for Fluent Security](/kristofferahl/FluentSecurity/wiki/Release-notes)
 
 ## Resources
-[Resources for Fluent Security](/kristofferahl/FluentSecurity/wiki/Resources)
+
+### Blog posts
+* [MVC3 Security: A Fluent Way](http://craigsdevspace.wordpress.com/2011/07/08/mvc3-security-a-fluent-way/)
+* [Fluent security with VB.Net](http://blogs.lessthandot.com/index.php/WebDev/ServerProgramming/ASPNET/fluent-security-with-vb-net)
