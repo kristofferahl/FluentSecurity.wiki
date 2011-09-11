@@ -27,4 +27,4 @@ Next we use the **Verify(expectations => {})** extensions method placing our exp
 
 The Verify extension returns an IEnumerable<ExpectationResult> with an expectation result for each expectation. To find out if our expectations are met we use the extension method Valid(). The extension method ErrorMessages() will give you a string representation of any expectations that has not been met.
 
-Using your testing framework of choice you should assert that results.Valid() is true and provide results.ErrorMessages() as the failure message for that assertion.
+**Using your testing framework of choice you should assert that results.Valid() is true** and provide results.ErrorMessages() as the failure message for that assertion.
