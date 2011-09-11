@@ -22,7 +22,7 @@ Next we use the **Verify(expectations => {})** extensions method placing our exp
 	});
 
 	// Assert
-	Assert.That(results.Valid(), results.ErrorMessages());
+	... Put your assertions here ...
 
 
 The Verify extension returns an IEnumerable<ExpectationResult> with an expectation result for each expectation. To find out if our expectations are met we use the extension method Valid(). The extension method ErrorMessages() will give you a string representation of any expectations that has not been met.
