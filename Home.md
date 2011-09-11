@@ -6,6 +6,7 @@ If you are new to Fluent Security, you can find the [getting started guide](http
 * [Policy violation handlers](/kristofferahl/FluentSecurity/wiki/Policy-violation-handlers)
 * [Using Fluent Security with an IoC container](/kristofferahl/FluentSecurity/wiki/IoC-container-integration)
 * [Testing - Verifying your configuration](/kristofferahl/FluentSecurity/wiki/Testing)
+* [Diagnostics](/kristofferahl/FluentSecurity/wiki/Diagnostics)
 
 ## Release notes
 [Release notes for Fluent Security](/kristofferahl/FluentSecurity/wiki/Release-notes)
