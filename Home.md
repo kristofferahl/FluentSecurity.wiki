@@ -11,6 +11,9 @@ If you are new to Fluent Security, you can find the [getting started guide](http
 ## Release notes
 [Release notes for Fluent Security](/kristofferahl/FluentSecurity/wiki/Release-notes)
 
+## Roadmap
+[Roadmap for Fluent Security](/kristofferahl/FluentSecurity/wiki/Roadmap)
+
 ## Resources
 
 ### Blog posts
