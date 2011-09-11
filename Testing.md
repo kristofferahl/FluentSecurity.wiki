@@ -28,3 +28,6 @@ Next we use the **Verify(expectations => {})** extensions method placing our exp
 The Verify extension returns an IEnumerable<ExpectationResult> with an expectation result for each expectation. To find out if our expectations are met we use the extension method Valid(). The extension method ErrorMessages() will give you a string representation of any expectations that has not been met.
 
 **Using your testing framework of choice you should assert that results.Valid() is true** and provide results.ErrorMessages() as the failure message for that assertion. You can find a full [NUnit example](http://www.fluentsecurity.net/getting-started) in the getting started guid.
+
+## Recommendations
+When testing your security configuration **you should be very specific about what you configuration expectations**. That way you can with confidence apply your policies using methods like ForAllControllersInAssembly in your configuration without the risk of doing something stupid. So instead of using the Expect<TController>() extension **you should in most cases be using the overload that lets you specify a controller action Expect<TController>(x => x.SomeAction())**.
