@@ -1,7 +1,7 @@
-# Testing - Verifying your configuration
+# Testing
 Having a security configuration is not of much use unless you can verify that it is correct. That is what FluentSecurity's  test helpers are for. It enables you to **testdrive your applicaiton** like you would with any other part of your system. It can be used with any of the major testing frameworks (like **NUnit**, **MbUnit**, **xUnit.net** and **MS Test**). **"FluentSecurity.TestHelper"** is available as a separate nuget package.
 
-## Getting started
+## Verifying your configuration
 Start by installing FluentSecurity.TestHelper in your test project. Make sure you have reference your favourite unit testing framework. Next you'll want to add a test fixture of some kind that can hold your expectations.
 
 Before you can get to the current configuration you need to **make sure you have configured Fluent Security**. When that is out the way we can now get to the current configuration using **SecurityConfiguration.Current**.
@@ -24,3 +24,7 @@ Next we use the **Verify(expectations => {})** extensions method placing our exp
 	// Assert
 	Assert.That(results.Valid(), results.ErrorMessages());
 
+
+The Verify extension returns an IEnumerable<ExpectationResult> with an expectation result for each expectation. To find out if our expectations are met we use the extension method Valid(). The extension method ErrorMessages() will give you a string representation of any expectations that has not been met.
+
+Using your testing framework of choice you should assert that results.Valid() is true and provide results.ErrorMessages() as the failure message for that assertion.
