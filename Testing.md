@@ -6,4 +6,21 @@ Start by installing FluentSecurity.TestHelper in your test project. Make sure yo
 
 Before you can get to the current configuration you need to **make sure you have configured Fluent Security**. When that is out the way we can now get to the current configuration using **SecurityConfiguration.Current**.
 
-Next we use the **Verify(expectations => {})** extensions method placing our expectations in the nested closure. Here's a short snippet of what that could look like:
+Next we use the **Verify(expectations => {})** extensions method placing our expectations in the nested closure. Here's a short snippet of what that could look like using the Arrange, Act, Assert style:
+
+	// Arrange
+	Bootstrapper.ConfigureSecurity();
+
+	// Act
+	var results = SecurityConfiguration.Current.Verify(expectations =>
+	{
+		expectations.Expect<HomeController>().Has<IgnorePolicy>();
+		expectations.Expect<AccountController>().Has<DenyAuthenticatedAccessPolicy>();
+		expectations.Expect<AccountController>(x => x.LogOff())
+					.Has<DenyAnonymousAccessPolicy>()
+					.DoesNotHave<DenyAuthenticatedAccessPolicy>();
+	});
+
+	// Assert
+	Assert.That(results.Valid(), results.ErrorMessages());
+
