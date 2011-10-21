@@ -4,6 +4,7 @@ Below is a **rough roadmap** for 1.* and the 2.0 release. **Things will change!*
 ## 1.?.?
  - ForAllControllersInNamespaceContainingType\<T>
  - RequireAllRolesPolicy
+ - DelegatePolicy
  - RemovePolicy\<TSecurityPolicy>
 
 ## 2.0.0
