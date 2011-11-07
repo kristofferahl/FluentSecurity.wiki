@@ -13,7 +13,7 @@ The user must be anonymous.
 ### RequireRolePolicy
 The user must be authenticated with one or more of the specified roles.
 
-### RequireAllRolesPolicy _(v. 1.3.0)_
+### RequireAllRolesPolicy _(v. 1.3.0+)_
 The user must be authenticated with all of the specified roles.
 
 ### IgnorePolicy
