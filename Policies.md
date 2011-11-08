@@ -20,7 +20,13 @@ The user must be authenticated with all of the specified roles.
 All users are allowed.
 
 ### DelegatePolicy _(v. 1.3.0+)_
-...
+The specified predicate must evaluate to true.
+
+Here's an example of how you could add a DelegatePolicy to SystemMonitorController that only allows local requests.
+
+	configuration.For<SystemMonitorController>().DelegatePolicy("LocalOnlyPolicy",
+		context => HttpContext.Current.Request.IsLocal
+	);
 
 ## Custom policies
 If needed, you can create your own policies by implementing the interface ISecurityPolicy. You can then add the policy to your configuration like this:
