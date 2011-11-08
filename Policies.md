@@ -26,10 +26,12 @@ The DelegatePolicy gives you a quick and easy way of adding custom policies to y
 
 The DelegatePolicy has a few overloads taking a number of different arguments:
 
-* A unique name. This is the name you setup expectations for in your tests. (required)
+* A *unique* name. This is the name you setup expectations for in your tests. (required)
 * A policy delegate that returns a boolean value or a PolicyResult. (required)
-* A violation handler delegate that returns an ActionResult. (optional)
+* A violation handler delegate that returns an ActionResult. (optional).
 * A failure message (optional)
+
+If no violation handler delegate is provided, the default convention is used to try and identify a PolicyViolationHandler by using the name given for the DelegatePolicy. [Read more about policy violation handlers](https://github.com/kristofferahl/FluentSecurity/wiki/Policy-violation-handlers).
 
 Here's a simple example of how you could add a DelegatePolicy to SystemMonitorController that only allows local requests.
 
