@@ -1,4 +1,5 @@
 # Release notes
+See the commits for a full history.
 
 ## Fluent Security 1.3.0 - _Not yet release_
  * Added new policy (RequireAllRolesPolicy)
