@@ -22,11 +22,14 @@ All users are allowed.
 ### DelegatePolicy _(v. 1.3.0+)_
 The specified delegate must return true or a success result (PolicyResult).
 
+The DelegatePolicy gives you a quick way of adding custom policies to your configuration. However, *it is not the recommended way to apply policies* if you intend to reuse the same policy elsewhere. In most cases you should still create a custom policies by implementing the ISecurityPolicy interface (see below documentation). *Don't be lazy!*
+
 The DelegatePolicy has a few overloads taking a number of different arguments:
- * A unique name. This is the name you setup expectations for in your tests. (required)
- * A policy delegate that returns a boolean value or a PolicyResult. (required)
- * A violation handler delegate that returns an ActionResult. (optional)
- * A failure message (optional)
+
+* A unique name. This is the name you setup expectations for in your tests. (required)
+* A policy delegate that returns a boolean value or a PolicyResult. (required)
+* A violation handler delegate that returns an ActionResult. (optional)
+* A failure message (optional)
 
 Here's a simple example of how you could add a DelegatePolicy to SystemMonitorController that only allows local requests.
 
