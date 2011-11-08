@@ -19,6 +19,9 @@ The user must be authenticated with all of the specified roles.
 ### IgnorePolicy
 All users are allowed.
 
+### DelegatePolicy _(v. 1.3.0+)_
+...
+
 ## Custom policies
 If needed, you can create your own policies by implementing the interface ISecurityPolicy. You can then add the policy to your configuration like this:
 `configuration.For<SomeController>().AddPolicy(new MyCustomPolicy());`
