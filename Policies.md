@@ -22,7 +22,7 @@ All users are allowed.
 ### DelegatePolicy _(v. 1.3.0+)_
 The specified delegate must return true or a success result (PolicyResult).
 
-The DelegatePolicy gives you a quick way of adding custom policies to your configuration. However, **it is not the recommended way to apply policies** if you intend to reuse the same policy elsewhere. In most cases you should still create a custom policies by implementing the ISecurityPolicy interface (see below documentation). *Don't be lazy!*
+The DelegatePolicy gives you a quick way of adding custom policies to your configuration. However, **it is not the recommended way to apply policies** if you intend to reuse the same policy elsewhere. In most cases you should still create a custom policies by implementing the ISecurityPolicy interface (see below documentation). **Don't be lazy!**
 
 The DelegatePolicy has a few overloads taking a number of different arguments:
 
