@@ -20,9 +20,15 @@ The user must be authenticated with all of the specified roles.
 All users are allowed.
 
 ### DelegatePolicy _(v. 1.3.0+)_
-The specified predicate must evaluate to true.
+The specified delegate must return true or a success result (PolicyResult).
 
-Here's an example of how you could add a DelegatePolicy to SystemMonitorController that only allows local requests.
+The DelegatePolicy has a few overloads taking a number of different arguments:
+ * A unique name. This is the name you setup expectations for in your tests. (required)
+ * A policy delegate that returns a boolean value or a PolicyResult. (required)
+ * A violation handler delegate that returns an ActionResult. (optional)
+ * A failure message (optional)
+
+Here's a simple example of how you could add a DelegatePolicy to SystemMonitorController that only allows local requests.
 
 	configuration.For<SystemMonitorController>().DelegatePolicy("LocalOnlyPolicy",
 		context => HttpContext.Current.Request.IsLocal
