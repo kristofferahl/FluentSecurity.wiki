@@ -43,7 +43,7 @@ Here's a simple example of how you could add a DelegatePolicy to SystemMonitorCo
 If needed, you can create your own policies by implementing the interface ISecurityPolicy. You can then add the policy to your configuration like this:
 `configuration.For<SomeController>().AddPolicy(new MyCustomPolicy());`
 
-**LocalOnlyPolicy example**
+### LocalOnlyPolicy example
 Here's an example of a policy that could be used to limit access to a controller to local requests.
 
 	public class LocalOnlyPolicy : ISecurityPolicy
