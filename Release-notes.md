@@ -5,6 +5,7 @@
  * Added support using delegate policies (DelegatePolicy)
  * Added Has\<T\>(predicate) and DoesNotHave\<T\>(predicate) expectation helpers
  * Added support for scanning for all controllers in namespace of a type  ForAllControllersInNamespaceContainingType
+ * Marked PolicyViolationException\<T\> as depricated
 
 ## Fluent Security 1.2.0
  * Added support Areas (Thanks to [Bas ter Vrugt](http://twitter.com/bastervrugt))
