@@ -8,6 +8,8 @@ See the commit history for the full release notes of each release.
  * Added support for scanning for all controllers in namespace of a type  ForAllControllersInNamespaceContainingType
  * Marked PolicyViolationException\<T\> as depricated
 
+Thanks to [Vish](http://twitter.com/vishcious/) and [Marius Schulz](http://twitter.com/MariusSchulz)
+
 ## Fluent Security 1.2.0
  * Added support Areas (Thanks to [Bas ter Vrugt](http://twitter.com/bastervrugt))
  * Fix for VB.NET compatibility (Thanks to [Christiaan Baes](http://twitter.com/chrissie1))
