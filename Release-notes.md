@@ -1,7 +1,7 @@
 # Release notes
 See the commit history for the full release notes of each release.
 
-## Fluent Security 1.3.0 - _Not yet release_
+## Fluent Security 1.3.0
  * Added new policy (RequireAllRolesPolicy)
  * Added support using delegate policies (DelegatePolicy)
  * Added Has\<T\>(predicate) and DoesNotHave\<T\>(predicate) expectation helpers
