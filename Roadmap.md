@@ -3,7 +3,7 @@ Below is a **rough roadmap** for 1.* and the 2.0 release. **Things will change!*
 
 ## 1.?.?
  - RemovePolicy\<TSecurityPolicy>
- - Violation mode (Stop on first violation vs. Enforce all policies)
+ - Policy execution mode (Stop on first violation vs. Execute all policies)
 
 ## 2.0.0
  - Caching of policy results
