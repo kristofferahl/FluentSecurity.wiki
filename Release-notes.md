@@ -3,7 +3,7 @@ See the commit history for the full release notes of each release.
 
 ## Fluent Security 1.3.0
  * Added new policy (RequireAllRolesPolicy)
- * Added support using delegate policies (DelegatePolicy)
+ * Added support for using delegate policies (DelegatePolicy)
  * Added Has\<T\>(predicate) and DoesNotHave\<T\>(predicate) expectation helpers
  * Added support for scanning for all controllers in namespace of a type  ForAllControllersInNamespaceContainingType
  * Marked PolicyViolationException\<T\> as depricated
