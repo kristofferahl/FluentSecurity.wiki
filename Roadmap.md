@@ -12,3 +12,6 @@ Below is a **rough roadmap** for 1.* and the 2.0 release. **Things will change!*
  - AddPolicy\<TSecurityPolicy>
  - Improved areas-support using registries
  - Bootstrapper package using Web Activator
+ - ...
+
+[Add any feature requests or issues here](/kristofferahl/FluentSecurity/issues)
