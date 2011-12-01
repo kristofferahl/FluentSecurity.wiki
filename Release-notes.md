@@ -8,11 +8,13 @@ See the commit history for the full release notes of each release.
  * Added support for scanning for all controllers in namespace of a type  ForAllControllersInNamespaceContainingType
  * Marked PolicyViolationException\<T\> as depricated
 
-Thanks to [Vish](http://twitter.com/vishcious/) and [Marius Schulz](http://twitter.com/MariusSchulz)
+_Released 2011-11-09_. Thanks to [Vish](http://twitter.com/vishcious/) and [Marius Schulz](http://twitter.com/MariusSchulz)
 
 ## Fluent Security 1.2.0
  * Added support Areas (Thanks to [Bas ter Vrugt](http://twitter.com/bastervrugt))
  * Fix for VB.NET compatibility (Thanks to [Christiaan Baes](http://twitter.com/chrissie1))
+
+_Released 2011-08-09_.
 
 ## Fluent Security 1.1.0
 + Added support for scanning for all controllers in:
@@ -20,5 +22,7 @@ Thanks to [Vish](http://twitter.com/vishcious/) and [Marius Schulz](http://twitt
  * A specified assembly (ForAllControllersInAssembly)
  * Assembly containing type (ForAllControllersInAssemblyContainingType)
 
+_Released 2011-07-04_.
+
 ## Fluent Security 1.0
-See documentation
+_Released 2011-06-19_. 
