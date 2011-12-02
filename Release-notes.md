@@ -1,10 +1,12 @@
 # Release notes
 See the commit history for the full release notes of each release.
 
-## Fluent Security 1.4.0 (not yet released)
+## Fluent Security 1.4.0
  * Added RemovePolicy\<TSecurityPolicy\>(predicate)
  * Marked RemovePoliciesFor as obsolete
  * Added support for changing the default PolicyExecutionMode to "stop on first violation"
+
+_Released 2011-12-02_. Thanks to [Vish](http://twitter.com/vishcious/)
 
 ## Fluent Security 1.3.0
  * Added new policy (RequireAllRolesPolicy)
