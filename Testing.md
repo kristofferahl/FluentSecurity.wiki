@@ -8,22 +8,23 @@ Before you can get to the current configuration you need to **make sure you have
 
 Next we use the **Verify(expectations => {})** extensions method placing our expectations in the nested closure. Here's a short snippet of what that could look like using the Arrange, Act, Assert style:
 
-	// Arrange
-	Bootstrapper.ConfigureSecurity();
+```csharp
+// Arrange
+Bootstrapper.ConfigureSecurity();
 
-	// Act
-	var results = SecurityConfiguration.Current.Verify(expectations =>
-	{
-		expectations.Expect<HomeController>().Has<IgnorePolicy>();
-		expectations.Expect<AccountController>().Has<DenyAuthenticatedAccessPolicy>();
-		expectations.Expect<AccountController>(x => x.LogOff())
-					.Has<DenyAnonymousAccessPolicy>()
-					.DoesNotHave<DenyAuthenticatedAccessPolicy>();
-	});
+// Act
+var results = SecurityConfiguration.Current.Verify(expectations =>
+{
+	expectations.Expect<HomeController>().Has<IgnorePolicy>();
+	expectations.Expect<AccountController>().Has<DenyAuthenticatedAccessPolicy>();
+	expectations.Expect<AccountController>(x => x.LogOff())
+		.Has<DenyAnonymousAccessPolicy>()
+		.DoesNotHave<DenyAuthenticatedAccessPolicy>();
+});
 
-	// Assert
-	... Put your assertions here ...
-
+// Assert
+... Put your assertions here ...
+```
 
 The Verify extension returns an IEnumerable<ExpectationResult> with an expectation result for each expectation. To find out if our expectations are met we use the extension method Valid(). The extension method ErrorMessages() will give you a string representation of any expectations that has not been met.
 
