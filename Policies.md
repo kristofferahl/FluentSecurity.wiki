@@ -31,7 +31,7 @@ The DelegatePolicy has a few overloads taking a number of different arguments:
 * A violation handler delegate that returns an ActionResult. (optional).
 * A failure message (optional)
 
-If no violation handler delegate is provided, the default convention is used to try and identify a IPolicyViolationHandler by using the name given for the DelegatePolicy. [Read more about policy violation handlers](https://github.com/kristofferahl/FluentSecurity/wiki/Policy-violation-handlers).
+If no violation handler delegate is provided, the default convention is used to try and identify a IPolicyViolationHandler by using the name given for the DelegatePolicy. [Read more about policy violation handlers](wiki/Policy-violation-handlers).
 
 Here's a simple example of how you could add a DelegatePolicy to SystemMonitorController that only allows local requests.
 
