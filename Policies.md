@@ -43,7 +43,7 @@ configuration.For<SystemMonitorController>().DelegatePolicy("LocalOnlyPolicy",
 
 ## Custom policies
 If needed, you can create your own policies by implementing the interface ISecurityPolicy. You can then add the policy to your configuration like this:
-`csharp configuration.For<SomeController>().AddPolicy(new MyCustomPolicy());`
+`configuration.For<SomeController>().AddPolicy(new MyCustomPolicy());`
 
 ### LocalOnlyPolicy example
 Here's an example of a policy that could be used to limit access to a controller to local requests.
