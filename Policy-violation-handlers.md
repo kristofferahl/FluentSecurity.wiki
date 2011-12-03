@@ -12,13 +12,15 @@ So if you want to create a handler for your "*LocalOnlyPolicy*" the name of the 
 If you don't like this convention you can create your very own policy violation handler selector by implementing the *IPolicyViolationHandlerSelector* interface and register it in your IoC-container. 
 
 ### Example policy violation handler
-	public class LocalOnlyPolicyViolationHandler : IPolicyViolationHandler
+```csharp
+public class LocalOnlyPolicyViolationHandler : IPolicyViolationHandler
+{
+	public ActionResult Handle(PolicyViolationException exception)
 	{
-		public ActionResult Handle(PolicyViolationException exception)
-		{
-			return new HttpUnauthorizedResult(exception.Message);
-		}
+		return new HttpUnauthorizedResult(exception.Message);
 	}
+}
+```
 
 ## Registering your policy violation handlers
 To get Fluent Security to use your custom violation handlers you need to register them. At this time, the only way to do this is by using an IoC-container. The following examples use Jeremy Miller's excellent [StructureMap](http://structuremap.net/structuremap/) but you can use any container you want. Here's the steps you need to take:
@@ -26,25 +28,29 @@ To get Fluent Security to use your custom violation handlers you need to registe
 ### 1. Register the violation handlers in your container
 Below is an example of registering all violation handlers in the calling assembly using StructureMap.
 
-	public class WebRegistry : Registry
+```csharp
+public class WebRegistry : Registry
+{
+	public WebRegistry()
 	{
-		public WebRegistry()
+		Scan(scan =>
 		{
-			Scan(scan =>
-			{
-				scan.TheCallingAssembly();
-				scan.AddAllTypesOf<IPolicyViolationHandler>();
-			});
-		}
+			scan.TheCallingAssembly();
+			scan.AddAllTypesOf<IPolicyViolationHandler>();
+		});
 	}
+}
+```
 
 ### 2. Register your IoC-container in Fluent Security
 You register your IoC-container by telling Fluent Security where to resolve instances from. Again, below is an example using StructureMap:
 
-	configuration.ResolveServicesUsing(type => ObjectFactory.GetAllInstances(type).Cast<object>());
+```csharp
+configuration.ResolveServicesUsing(type => ObjectFactory.GetAllInstances(type).Cast<object>());
+```
 
 That's it! Fluent Security will now use the appropriate violation handler when a policy violation occurs.
-Read more about [using Fluent Security with an IoC container](/kristofferahl/FluentSecurity/wiki/IoC-container-integration).
+Read more about [using Fluent Security with an IoC container](IoC-container-integration).
 
 ## Gotcha's
 * Fluent Security uses a naming convention to locate the correct policy violation handler. See "Naming your handler".
