@@ -47,15 +47,15 @@ If needed, you can create your own policies by implementing the interface ISecur
 Here's an example of a policy that could be used to limit access to a controller to local requests.
 
 ```csharp
-	public class LocalOnlyPolicy : ISecurityPolicy
+public class LocalOnlyPolicy : ISecurityPolicy
+{
+	public PolicyResult Enforce(ISecurityContext context)
 	{
-		public PolicyResult Enforce(ISecurityContext context)
-		{
-			return HttpContext.Current.Request.IsLocal ?
-				PolicyResult.CreateSuccessResult(this) :
-				PolicyResult.CreateFailureResult(this, "Access denied!");
-		}
+		return HttpContext.Current.Request.IsLocal ?
+			PolicyResult.CreateSuccessResult(this) :
+			PolicyResult.CreateFailureResult(this, "Access denied!");
 	}
+}
 ```
 
 ## Gotcha's
