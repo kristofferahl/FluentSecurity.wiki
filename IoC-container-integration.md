@@ -18,9 +18,7 @@ Here's what it would look like using the [Common Service Locator](http://commons
 ```csharp
 SecurityConfigurator.Configure(configuration =>
 {
-	...
 	configuration.ResolveServicesUsing(ServiceLocator.Current.GetAllInstances);
-	...
 });
 ```
 
