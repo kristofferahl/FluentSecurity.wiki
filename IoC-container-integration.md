@@ -27,12 +27,10 @@ In this case, whenever Fluent Security needs an instance it will ask your contai
 ```csharp
 SecurityConfigurator.Configure(configuration =>
 {
-	...
 	configuration.ResolveServicesUsing(
 		ServiceLocator.Current.GetAllInstances,
 		ServiceLocator.Current.GetInstance
 		);
-	...
 });
 ```
 
@@ -41,12 +39,10 @@ Here's where it gets a bit tricky. If you are fine with registering everything F
 ```csharp
 SecurityConfigurator.Configure(configuration =>
 {
-	...
 	configuration.ResolveServicesUsing(
 		type => ObjectFactory.GetAllInstances(type).Cast<object>(),
 		type => ObjectFactory.TryGetInstance(type)
 		);
-	...
 });
 ```
 
@@ -75,9 +71,7 @@ Here's what it would look like using the above service locator class:
 ```csharp
 SecurityConfigurator.Configure(configuration =>
 {
-	...
 	configuration.ResolveServicesUsing(new FluentSecurityServiceLocator());
-	...
 });
 ```
 
