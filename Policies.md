@@ -35,9 +35,11 @@ If no violation handler delegate is provided, the default convention is used to 
 
 Here's a simple example of how you could add a DelegatePolicy to SystemMonitorController that only allows local requests.
 
-	configuration.For<SystemMonitorController>().DelegatePolicy("LocalOnlyPolicy",
-		context => HttpContext.Current.Request.IsLocal
-	);
+```csharp
+configuration.For<SystemMonitorController>().DelegatePolicy("LocalOnlyPolicy",
+	context => HttpContext.Current.Request.IsLocal
+);
+```
 
 ## Custom policies
 If needed, you can create your own policies by implementing the interface ISecurityPolicy. You can then add the policy to your configuration like this:
