@@ -19,6 +19,7 @@ If you are new to Fluent Security, you can find the [getting started guide](http
 ## Resources
 
 ### Blog posts
+* [Securing an ASP.NET MVC Application using FluentSecurity](http://www.marius-schulz.net/blog/securing-an-aspnet-mvc-application-using-fluentsecurity)
 * [MVC3 Security: A Fluent Way](http://craigsdevspace.wordpress.com/2011/07/08/mvc3-security-a-fluent-way/)
 * [Fluent security with VB.Net](http://blogs.lessthandot.com/index.php/WebDev/ServerProgramming/ASPNET/fluent-security-with-vb-net)
 * [Implement secure ASP.NET MVC applications](http://www.codeproject.com/KB/aspnet/ASPNET-MVC-Security.aspx)
