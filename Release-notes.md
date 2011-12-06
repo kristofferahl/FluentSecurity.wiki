@@ -2,7 +2,7 @@
 See the commit history for the full release notes of each release.
 
 ## Fluent Security 1.4.0
- * Added RemovePolicy <TSecurityPolicy>(predicate)
+ * Added RemovePolicy\<TSecurityPolicy\>(predicate)
  * Marked RemovePoliciesFor as obsolete
  * Added support for changing the default PolicyExecutionMode to "stop on first violation"
  * Added missing .Clear() in DefaultPolicyAppender for RequireAllRolesPolicy
