@@ -3,7 +3,7 @@
 **NOTE: These changes/features will not be available until version 2.0 is released.**
 
 - (**Removed**) Removed RemovePoliciesFor from ConfigurationExpression. Use RemovePolicy on IPolicyContainer and IConventionPolicyContainer.
-- (**Removed**) Removed PolicyViolationException<TSecurityPolicy> as exceptions should be created based on PolicyResult.
+- (**Removed**) Removed PolicyViolationException\<TSecurityPolicy\> as exceptions should be created based on PolicyResult.
 - (**Removed**) Removed PolicyExecutionMode and changed the default policy execution behavior to "stop on first violation".
 - (**New**) Added support for using AllowAny to add an IgnorePolicy.
 - (**New**) Added support for changing the default cache lifecycle of policy results using the Advanced.SetDefaultResultsCacheLifecycle option.
