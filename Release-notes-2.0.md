@@ -9,3 +9,4 @@
 - (**New**) Added support for changing the default cache lifecycle of policy results using the Advanced.SetDefaultResultsCacheLifecycle option.
 - (**New**) Added support for providing custom cache keys for policies using the ICacheKeyProvider interface.
 - (**New**) Added support for specifying a cache lifecycle using CacheResultsOf\<TSecurityPolicy\>.
+- (**New**) Added support for specifying a cache level using CacheResultsOf\<TSecurityPolicy\>. Supported levels are Controller, ControllerAction and Policy.
