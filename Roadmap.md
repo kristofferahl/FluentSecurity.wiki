@@ -6,6 +6,7 @@ No releases planned...
 
 ## 2.0.0
  - Caching of policy results
+ - Custom and typed ISecurityContext
  - DefaultPolicyViolationHandler
  - IoC-support for policies
  - AddPolicy\<TSecurityPolicy>
