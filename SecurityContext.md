@@ -15,3 +15,7 @@ In order to add data to the Data property of ISecurityContext you need to specif
 		context.Data.HttpMethod = HttpContext.Current.Request.HttpMethod
 		);
 
+## Creating a custom ISecurityContext
+
+
+## Working with typed contexts
