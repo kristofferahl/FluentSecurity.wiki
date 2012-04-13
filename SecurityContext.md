@@ -19,7 +19,7 @@ In order to add data to the Data property of ISecurityContext you need to specif
 FluentSecurity allows you to create and use custom security contexts. Simply implement the ISecurityContext interface and register the instance in your IoC-container. When FluentSecurity needs an instance of ISecurityContext it will ask your container for it. This will typically happen once per HTTP request.
 
 ## Working with typed contexts
-With the addition of the Data property on ISecurityContext it's become much easier to create policies that can access route values etc. But wouldn't it be nice to be able to work with typed data? Well, you can. Let's say you want an easy way to access the route value of the id url parameter. Here's an example:
+With the addition of the Data property on ISecurityContext it's become much easier to create policies that can access route values etc. But wouldn't it be nice to be able to work with typed data? Well, you can. Let's say you want an easy way to access the value of the id route parameter. Here's an example:
 
 ```C#
 public class ContextWithId : SecurityContextWrapper
@@ -43,3 +43,5 @@ public class PolicyConsumingId : SecurityPolicyBase<ContextWithId>
 	}
 }
 ```
+
+As you can see it's as easy as creating a context inheriting from SecurityContextWrapper (or *MvcSecurityConctext*). To use the typed context in your policy you need to inherit from SecurityPolicyBase\<T\> where T is your custom context type.
