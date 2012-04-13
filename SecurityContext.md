@@ -16,6 +16,6 @@ In order to add data to the Data property of ISecurityContext you need to specif
 		);
 
 ## Creating a custom ISecurityContext
-
+FluentSecurity allows you to create and use custom security contexts. Simply implement the ISecurityContext interface and register the instance in your IoC-container. When FluentSecurity needs an instance of ISecurityContext it will ask your container for it. This will typically happen once per HTTP request.
 
 ## Working with typed contexts
