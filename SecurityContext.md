@@ -32,3 +32,14 @@ public class ContextWithId : SecurityContextWrapper
 	}
 }
 ```
+
+```C#
+public class PolicyConsumingId : SecurityPolicyBase<ContextWithId>
+{
+	public override PolicyResult Enforce(ContextWithId securityContext)
+	{
+		var currentId = securityContext.Id;
+		... Do stuff with the id ...
+	}
+}
+```
