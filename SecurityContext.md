@@ -7,3 +7,11 @@ When a policy is enforced it is passed an instance of ISecurityContext. ISecurit
 As of version 2.0, ISecurityContext contains a Data property. The Data property is an [ExpandoObject](http://msdn.microsoft.com/en-us/library/system.dynamic.expandoobject.aspx) that allows you to add custom data to it. You can then get to it from within a policy when it is enforced.
 
 **By default the Data property contains the RouteValueDictionary for the current request (x.Data.RouteValues)**. This allows you to write policies that use route data to determine if a policy is met or not.
+
+### Modifying ISecurityContext.Data
+In order to add data to the Data property of ISecurityContext you need to specify a modifyer. This is done by calling ```configuration.Advanced.ModifySecurityContext(context => {})```. In the closure you can access the Data property and add you custom data. So if you wanted to add information about the HTTP method used you could do something like this:
+
+	configuration.Advanced.ModifySecurityContext(context =>
+		context.Data.HttpMethod = HttpContext.Current.Request.HttpMethod
+		);
+
