@@ -44,4 +44,4 @@ public class PolicyConsumingId : SecurityPolicyBase<ContextWithId>
 }
 ```
 
-As you can see it's as easy as creating a context inheriting from SecurityContextWrapper (or *MvcSecurityConctext*). To use the typed context in your policy you need to inherit from SecurityPolicyBase\<T\> where T is your custom context type.
+As you can see it's as easy as creating a context inheriting from SecurityContextWrapper (or *MvcSecurityContext*). To use the typed context in your policy you need to inherit from SecurityPolicyBase\<T\> where T is your custom context type.
