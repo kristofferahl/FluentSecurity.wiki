@@ -50,3 +50,6 @@ In order for this to work properly you need to **make sure your context has a si
 
  - You will manually have to add route values to the Data property
  - You will have to implement the interface from scratch
+
+### MvcSecurityContext
+...
