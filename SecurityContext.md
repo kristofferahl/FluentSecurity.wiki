@@ -16,10 +16,10 @@ In order to add data to the Data property of ISecurityContext you need to specif
 		);
 
 ## Creating a custom ISecurityContext
-FluentSecurity allows you to create and use custom security contexts. Simply implement the ISecurityContext interface and register the instance in your IoC-container. When FluentSecurity needs an instance of ISecurityContext it will ask your container for it. This will typically happen once per HTTP request.
+FluentSecurity allows you to create and use custom security contexts. Simply implement the ISecurityContext interface and register the instance in your IoC-container. When FluentSecurity needs an instance of ISecurityContext it will ask your container for it. This will typically happen once per HTTP request. **Note that registering a context in your container will require you to manually add route values to the Data property. See the next section for an easier and better approach.**
 
 ## Working with typed contexts
-With the addition of the Data property on ISecurityContext it's become much easier to create policies that can access route values etc. But wouldn't it be nice to be able to work with typed data? Well, you can. Let's say you want an easy way to access the value of the id route parameter. Here's an example:
+With the addition of the Data property on ISecurityContext it's become much easier to create policies that can access route values etc. But wouldn't it be nice to be able to work with typed contexts? Well, you can! Let's say you want an easy way to access the value of the id route parameter. Here's an example:
 
 ```C#
 public class ContextWithId : SecurityContextWrapper
@@ -44,4 +44,4 @@ public class PolicyConsumingId : SecurityPolicyBase<ContextWithId>
 }
 ```
 
-As you can see it's as easy as creating a context inheriting from SecurityContextWrapper (or *MvcSecurityContext*). To use a typed context in your policy you need to inherit from SecurityPolicyBase\<T\> where T is type of context. This means that **you can have different types of contexts for each policy**. In order for this to work properly you need to make sure your context has a single constructor argument of type ISecurityContext.
+As you can see it's as easy as creating a context inheriting from SecurityContextWrapper (or *MvcSecurityContext*). To use a typed context in your policy you need to inherit from SecurityPolicyBase\<T\> where T is type of context. This means that **you can have different types of contexts for each policy**. In order for this to work properly you need to make sure your context has a single constructor argument of type ISecurityContext. So in this case you would not register the context in your IoC-container. It is possible but I would not recommend it as it has some side effects that  
