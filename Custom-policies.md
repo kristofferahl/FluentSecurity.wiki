@@ -20,8 +20,14 @@ public class LocalOnlyPolicy : ISecurityPolicy
 ```
 
 ## Adding a custom policy
-Once your policy is created you can add it to the configuration like this:
+Once your policy is created there are 2 ways that you can use to add it to the configuration.
+
+### Using AddPolicy(policyInstance)
 `configuration.For<SomeController>().AddPolicy(new MyCustomPolicy());`
+
+### Using AddPolicy\<Policy\>
+`configuration.For<SomeController>().AddPolicy<MyCustomPolicy>();`
+
 
 # Dependency injection for policies
 *(This feature will be introduced in v.2.0)*
