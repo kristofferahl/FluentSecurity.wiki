@@ -54,4 +54,4 @@ You generally don't want to register contexts in your IoC-container! It is possi
  - You will have to implement the interface from scratch
 
 ### MvcSecurityContext
-...
+The MvcSecurityContext class is simply a helper context that gives you an easy way to access route values. So instead of typing Data.RouteValues you get a property called RouteValues on your context that is of type RouteValueDictionary.
