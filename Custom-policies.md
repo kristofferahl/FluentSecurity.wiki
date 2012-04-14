@@ -37,7 +37,7 @@ configuration.For<SomeController>().AddPolicy<MyCustomPolicy>();
 Instead of adding a specific instance of a policy you add a marker policy for that type. At runtime the policy will be created/resolved and then used to enforce security. If an IoC-container is configured, Fluent Security will ask the container for the policy. If no policy is returned from the container FluentSecurity will try to create it. This requires the policy to have an empty constructor. While it is possible to use this option for policies with no constructor arguments you should know that **there will be a performance hit** as Activator.CreateInstance is used to create the policy.
 
 # Dependency injection for policies
-FluentSecurity now has support for resolving policies from an IoC-container. In order to use this feature you need to [set up an IoC-container](IoC-container-integration) and add your policies using AddPolicy\<TPolicy\> (see the previous section).
+As of version 2.0, FluentSecurity supports resolving policies from an IoC-container. In order to use this feature you need to [set up an IoC-container](IoC-container-integration) and add your policies using AddPolicy\<TPolicy\> (see the previous section).
 
 ## Gotcha's
 In the standard scenario you can expect a single call per HTTP request. *If your policies do any type of heavy lifting (like calling a database) you should look into [using the caching mechanism](Caching) provided by FluentSecurity.*
