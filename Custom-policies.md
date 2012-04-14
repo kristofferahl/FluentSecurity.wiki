@@ -1,4 +1,6 @@
 # Custom policies
+*(This feature will be introduced in v.2.0)*
+
 If the [policies shipped with FluentSecurity](Policies) is not enough, you have the option of creating custom policies. This section will show you how to create and apply your own policies.
 
 ## Creating a custom policy
@@ -28,9 +30,8 @@ Once your policy is created there are 2 ways that you can use to add it to the c
 ### Using AddPolicy\<Policy\>
 `configuration.For<SomeController>().AddPolicy<MyCustomPolicy>();`
 
-
 # Dependency injection for policies
-*(This feature will be introduced in v.2.0)*
+TODO: Add documentation
 
 ## Gotcha's
 In the standard scenario you can expect a single call per HTTP request. *If your policies do any type of heavy lifting (like calling a database) you should look into [using the caching mechanism](Caching) provided by FluentSecurity.*
