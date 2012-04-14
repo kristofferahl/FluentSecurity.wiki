@@ -27,7 +27,7 @@ Once your policy is created there are 2 ways that you can use to add it to the c
 ### Using AddPolicy(policyInstance)
 `configuration.For<SomeController>().AddPolicy(new MyCustomPolicy());`
 
-### Using AddPolicy\<Policy\>
+### Using AddPolicy\<Policy\>()
 `configuration.For<SomeController>().AddPolicy<MyCustomPolicy>();`
 
 # Dependency injection for policies
