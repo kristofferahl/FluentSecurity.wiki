@@ -34,7 +34,7 @@ If your policy has no constructor arguments this is probably the most efficient 
 ```
 configuration.For<SomeController>().AddPolicy<MyCustomPolicy>();
 ```
-Instead of adding a specific instance of a policy you add a marker policy for that type (lazy). At runtime the policy will be created/resolved and then used to enforce security. It is possible to use this option for policies with no constructor arguments but there will be a performance hit as Activator.CreateInstance is used to create the policy.
+Instead of adding a specific instance of a policy you add a marker policy for that type (lazy). At runtime the policy will be created/resolved and then used to enforce security. It is possible to use this option for policies with no constructor arguments but **there will be a performance hit** as Activator.CreateInstance is used to create the policy.
 
 # Dependency injection for policies
 TODO: Add documentation
