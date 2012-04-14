@@ -1,5 +1,30 @@
 # Custom policies
-TODO: Add documentation about custom policies here.
+If the policies shipped with FluentSecurity is not enought you have the option of creating custom policies. This section will show you how to create and apply your custom policies.
+
+## Creating a custom policy
+You create custom policies by implementing the interface ISecurityPolicy.
+
+### LocalOnlyPolicy example
+Here's an example of a policy that could be used to limit access to a controller to local requests.
+
+```C#
+public class LocalOnlyPolicy : ISecurityPolicy
+{
+	public PolicyResult Enforce(ISecurityContext context)
+	{
+		return HttpContext.Current.Request.IsLocal ?
+			PolicyResult.CreateSuccessResult(this) :
+			PolicyResult.CreateFailureResult(this, "Access denied!");
+	}
+}
+```
+
+## Adding a custom policy
+Once your policy is created you can add it to the configuration like this:
+`configuration.For<SomeController>().AddPolicy(new MyCustomPolicy());`
 
 # Dependency injection for policies
 *(This feature will be introduced in v.2.0)*
+
+## Gotcha's
+In the standard scenario you can expect a single call per HTTP request. *If your policies do any type of heavy lifting (like calling a database) you should look into using the caching mechanism provided by FluentSecurity.*
