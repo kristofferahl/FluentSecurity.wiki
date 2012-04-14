@@ -1,5 +1,5 @@
 # Custom policies
-*(This feature will be introduced in v.2.0)*
+*(Some of the features described in this document will be introduced in v.2.0)*
 
 If the [policies shipped with FluentSecurity](Policies) is not enough, you have the option of creating custom policies. This section will show you how to create and apply your own policies.
 
