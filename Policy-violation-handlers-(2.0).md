@@ -48,6 +48,11 @@ Using this syntax adds a "*DefaultPolicyViolationHandlerIsInstanceConvention*" t
 
 **Note that specifying a default policy violation handler will replace any conflicting conventions related to default policy violation handlers** (DefaultPolicyViolationHandlerIsInstanceConvention, DefaultPolicyViolationHandlerIsOfTypeConvention, FindDefaultPolicyViolationHandlerByNameConvention).
 
+## Overriding conventions
+The default conventions as described earlier are there to help you get started but FluentSecurity allows you to define your own conventions for how violation handlers are selected. It is important to remember that FluentSecurity adds all conventions at the beginning of the conventions list....
+
+...
+
 ## Registering your policy violation handlers
 To get Fluent Security to use your custom violation handlers you need to register them. At this time, the only way to do this is by using an IoC-container. The following examples use Jeremy Miller's excellent [StructureMap](http://structuremap.net/structuremap/) but you can use any container you want. Here's the steps you need to take:
 
