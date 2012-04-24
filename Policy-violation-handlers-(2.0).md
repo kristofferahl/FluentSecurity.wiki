@@ -61,7 +61,19 @@ configuration.Advanced.Violations(violations =>
 
 In the example above we specify that violations of a *DenyAnonymousAccessPolicy* is handled by *DenyAnonymousAccessPolicyViolationHandler*. We also specify that violations of our custom policy *AdministratorsOnlyPolicy* is handled by an instance of *AdministratorPolicyViolationHandler*.
 
+In the following example we are using ```violations.Of(predicate)``` to specify a handler that should be used when the predicate is matched. This can be useful if you want to use the same handler for more multiple policy types.
+
+```C#
+configuration.Advanced.Violations(violations =>
+{
+	violations.Of(policyResult => policyResult.PolicyType.BaseType == typeof(AdministratorPolicyBase)).IsHandledBy<AdministratorPolicyViolationHandler>();
+});
+```
+
+### IsHandledBy
 If you want handlers to be resolved from your IoC-container you should always use the ```IsHandledBy<T>()``` option. If you are not using an IoC-container or your handler has no dependencies, you can just as easily use ```IsHandledBy(() => handlerInstance)```.
+
+### A note about conventions and order
 
 It is important to remember that FluentSecurity adds all conventions at the beginning of the conventions list. **In essence, the last convention added will be executed first.**
 
