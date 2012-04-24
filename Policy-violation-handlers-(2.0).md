@@ -44,6 +44,8 @@ This requires that the handler is registered in your IoC-container. If you are n
 configuration.DefaultPolicyViolationHandlerIs(() => new MyDefaultPolicyViolationHandler());
 ```
 
+**Note that specifying a default policy violation handler will replace any conflicting conventions related to default policy violation handlers** (DefaultPolicyViolationHandlerIsInstanceConvention, DefaultPolicyViolationHandlerIsOfTypeConvention, FindDefaultPolicyViolationHandlerByNameConvention).
+
 ## Registering your policy violation handlers
 To get Fluent Security to use your custom violation handlers you need to register them. At this time, the only way to do this is by using an IoC-container. The following examples use Jeremy Miller's excellent [StructureMap](http://structuremap.net/structuremap/) but you can use any container you want. Here's the steps you need to take:
 
