@@ -63,7 +63,7 @@ In the example above we specify that violations of a *DenyAnonymousAccessPolicy*
 
 If you want handlers to be resolved from your IoC-container you should always use the ```IsHandledBy<T>()``` option. If you are not using an IoC-container or your handler has no dependencies, you can just as easily use ```IsHandledBy(() => handlerInstance)```.
 
-It is important to remember that FluentSecurity adds all conventions at the beginning of the conventions list. In essence, the last convention added will be executed first.
+It is important to remember that FluentSecurity adds all conventions at the beginning of the conventions list. **In essence, the last convention added will be executed first.**
 
 ## Registering your policy violation handlers
 To get Fluent Security to use your custom violation handlers you need to register them. At this time, the only way to do this is by using an IoC-container. The following examples use Jeremy Miller's excellent [StructureMap](http://structuremap.net/structuremap/) but you can use any container you want. Here's the steps you need to take:
