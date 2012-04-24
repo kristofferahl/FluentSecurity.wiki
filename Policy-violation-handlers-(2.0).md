@@ -7,7 +7,10 @@ When a policy is violated, FluentSecurity will by default throw a *PolicyViolati
 Create a class and implement the **IPolicyViolationHandler** interface. There's really not much you have to do. The only requirement is that you return an ActionResult of some kind. Any class inheriting from ActionResult can be returned. So HttpUnauthorizedResult, JsonResult, RedirectResult and ViewResult will all work! More about ActionResult's can be found here: http://msdn.microsoft.com/en-us/library/system.web.mvc.actionresult.aspx
 
 ## Conventions
-FluentSecurity uses conventions to select the appropriate violation handler when a policy violation occurs. It will loop through the applied conventions (*IPolicyViolationHandlerConvention*) returning the first ActionResult returned by a convetion. So if a convention returns null FluentSecurity moves on to the next convention.
+FluentSecurity uses conventions to select the appropriate violation handler when a policy violation occurs. It will loop through the applied conventions (*IPolicyViolationHandlerConvention*) returning the first ActionResult returned by a convetion. So if a convention returns null FluentSecurity moves on to the next convention. By default the following two conventions are applied to all configurations:
+
+1. FindByPolicyNameConvention
+2. FindDefaultPolicyViolationHandlerByNameConvention
 
 ### Naming your handler
 Fluent Security uses a naming convention to locate the correct policy violation handler. Name your handler according to this format: **\<PolicyName\>ViolationHandler.**
