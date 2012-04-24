@@ -1,4 +1,6 @@
 # Policy violation handlers (2.0)
+*(Some of the features described in this document will be introduced in v.2.0)*
+
 When a policy is violated, Fluent Security will throw a PolicyViolationException. The PolicyViolationException will have a Message as well as the type (PolicyType) of the policy that was violated . You can catch the exception in your application and deal with it any way you want. While this will get you started securing your controllers this is probably not what you want do in the long run. Instead you want to create and register an IPolicyViolationHandler for your policy.
 
 ## Creating a policy violation handler
