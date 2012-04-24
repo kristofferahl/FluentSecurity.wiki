@@ -6,6 +6,17 @@ When a policy is violated, FluentSecurity will by default throw a *PolicyViolati
 ## Creating a policy violation handler
 Create a class and implement the **IPolicyViolationHandler** interface. There's really not much you have to do. The only requirement is that you return an ActionResult of some kind. Any class inheriting from ActionResult can be returned. So HttpUnauthorizedResult, JsonResult, RedirectResult and ViewResult will all work! More about ActionResult's can be found here: http://msdn.microsoft.com/en-us/library/system.web.mvc.actionresult.aspx
 
+### Example policy violation handler
+```csharp
+public class LocalOnlyPolicyViolationHandler : IPolicyViolationHandler
+{
+	public ActionResult Handle(PolicyViolationException exception)
+	{
+		return new HttpUnauthorizedResult(exception.Message);
+	}
+}
+```
+
 ## Conventions
 FluentSecurity uses conventions to select the appropriate violation handler when a policy violation occurs. It will loop through the applied conventions (*IPolicyViolationHandlerConvention*) returning the first ActionResult returned by a convetion. So if a convention returns null FluentSecurity moves on to the next convention. **By default the following two conventions are applied to all configurations**:
 
@@ -17,18 +28,8 @@ This conventions inspects the name of policy violation handlers and tries to mat
 
 So if you want to create a handler for your "*LocalOnlyPolicy*" the name of the handler must be "*LocalOnlyPolicyViolationHandler*". If you want a handler for the "*DenyAnonymousAccessPolicy*" you must name it "*DenyAnonymousAccessPolicyViolationHandler*".
 
- 
+### FindDefaultPolicyViolationHandlerByNameConvention
 
-### Example policy violation handler
-```csharp
-public class LocalOnlyPolicyViolationHandler : IPolicyViolationHandler
-{
-	public ActionResult Handle(PolicyViolationException exception)
-	{
-		return new HttpUnauthorizedResult(exception.Message);
-	}
-}
-```
 
 ## Registering your policy violation handlers
 To get Fluent Security to use your custom violation handlers you need to register them. At this time, the only way to do this is by using an IoC-container. The following examples use Jeremy Miller's excellent [StructureMap](http://structuremap.net/structuremap/) but you can use any container you want. Here's the steps you need to take:
