@@ -74,15 +74,16 @@ configuration.Advanced.Violations(violations =>
 ### IsHandledBy
 If you want handlers to be resolved from your IoC-container you should always use the ```IsHandledBy<T>()``` option. If you are not using an IoC-container or your handler has no dependencies, you can just as easily use ```IsHandledBy(() => handlerInstance)```.
 
-### Custom conventions
-By using ```violations.AddConvention(instance)``` you can add your own conventions to the mix. FluentSecurity will then use those conventions in the same way as the conventions provided by FluentSecurity. It is also possible to remove conventions using ```violations.RemoveConventions<TConvention>()``` or ```violations.RemoveConventions(predicate)```. If you need direct access to the conventions collection you can get to it using ```configuration.Advanced.Conventions```.
-
 ### A note about conventions and the order of execution
 
 It is important to remember that FluentSecurity adds all conventions at the beginning of the conventions list. **In essence, the last convention added will be executed first.**
 
-## Registering your policy violation handlers
-To get Fluent Security to use your custom violation handlers you need to register them. At this time, the only way to do this is by using an IoC-container. The following examples use Jeremy Miller's excellent [StructureMap](http://structuremap.net/structuremap/) but you can use any container you want. Here's the steps you need to take:
+### Custom conventions
+By using ```violations.AddConvention(instance)``` you can add your own conventions (IPolicyViolationHandlerConvention) to the mix. FluentSecurity will then use those conventions in the same way as the conventions provided by FluentSecurity. It is also possible to remove conventions using ```violations.RemoveConventions<TConvention>()``` and ```violations.RemoveConventions(predicate)```. If you need direct access to the conventions collection you can get to it using ```configuration.Advanced.Conventions```.
+
+
+## Registering your policy violation handlers in an IoC-container
+To get FluentSecurity to use resolve violation handlers from a container you first need to register them. The following examples use Jeremy Miller's excellent [StructureMap](http://structuremap.net/structuremap/) but you can use any container you want. Here's the steps you need to take:
 
 ### 1. Register the violation handlers in your container
 Below is an example of registering all violation handlers in the calling assembly using StructureMap.
@@ -104,16 +105,16 @@ public class WebRegistry : Registry
 ### 2. Register your IoC-container in Fluent Security
 You register your IoC-container by telling Fluent Security where to resolve instances from. Again, below is an example using StructureMap:
 
-```csharp
+```C#
 configuration.ResolveServicesUsing(type => ObjectFactory.GetAllInstances(type).Cast<object>());
 ```
 
-That's it! Fluent Security will now use the appropriate violation handler when a policy violation occurs.
+That's it! Fluent Security can now resolve violation handlers from your container when a policy violation occurs.
 Read more about [using Fluent Security with an IoC container](IoC-container-integration).
 
 ## It's not working as expected... What do I do?
 If you don't like working with conventions you can create your very own policy violation handler selector by implementing the *IPolicyViolationHandlerSelector* interface and register it in your IoC-container. This will give you full control of what violation handler is selected and used when a violation occurs.
 
 ## Gotcha's
-* Fluent Security uses a naming convention to locate the correct policy violation handler. See "Naming your handler".
-* Don't forget to bootstrap your IoC-container before trying to use it in Fluent Security.
+* FluentSecurity uses conventions to locate the correct policy violation handler. See "Conventions".
+* Don't forget to bootstrap your IoC-container before trying to use it in FluentSecurity.
