@@ -57,11 +57,11 @@ You register your IoC-container by telling Fluent Security where to resolve inst
 configuration.ResolveServicesUsing(type => ObjectFactory.GetAllInstances(type).Cast<object>());
 ```
 
-## Conventions, conventions... It's not working as expected. What do I do?
-If you don't like working with conventions you can create your very own policy violation handler selector by implementing the *IPolicyViolationHandlerSelector* interface and register it in your IoC-container. This will give you full control of what violation handler is selected and used when a violation occurs.
-
 That's it! Fluent Security will now use the appropriate violation handler when a policy violation occurs.
 Read more about [using Fluent Security with an IoC container](IoC-container-integration).
+
+## It's not working as expected... What do I do?
+If you don't like working with conventions you can create your very own policy violation handler selector by implementing the *IPolicyViolationHandlerSelector* interface and register it in your IoC-container. This will give you full control of what violation handler is selected and used when a violation occurs.
 
 ## Gotcha's
 * Fluent Security uses a naming convention to locate the correct policy violation handler. See "Naming your handler".
