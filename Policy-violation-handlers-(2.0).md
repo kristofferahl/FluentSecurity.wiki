@@ -17,7 +17,7 @@ public class LocalOnlyPolicyViolationHandler : IPolicyViolationHandler
 }
 ```
 
-## Conventions
+## Conventions - How violation handlers are selected
 FluentSecurity uses conventions to select the appropriate violation handler when a policy violation occurs. It will loop through the applied conventions (*IPolicyViolationHandlerConvention*) returning the first ActionResult returned by a convetion. So if a convention returns null FluentSecurity moves on to the next convention. **By default the following two conventions are applied to all configurations**:
 
 1. FindByPolicyNameConvention
