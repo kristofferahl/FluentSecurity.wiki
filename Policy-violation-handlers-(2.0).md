@@ -12,12 +12,12 @@ FluentSecurity uses conventions to select the appropriate violation handler when
 1. FindByPolicyNameConvention
 2. FindDefaultPolicyViolationHandlerByNameConvention
 
-### Naming your handler
-Fluent Security uses a naming convention to locate the correct policy violation handler. Name your handler according to this format: **\<PolicyName\>ViolationHandler.**
+### FindByPolicyNameConvention
+This conventions inspects the name of policy violation handlers and tries to match it to the type name of the policy that was violated. To use this convention you name your handler according to this format: **\<PolicyName\>ViolationHandler.**
 
 So if you want to create a handler for your "*LocalOnlyPolicy*" the name of the handler must be "*LocalOnlyPolicyViolationHandler*". If you want a handler for the "*DenyAnonymousAccessPolicy*" you must name it "*DenyAnonymousAccessPolicyViolationHandler*".
 
-If you don't like this convention you can create your very own policy violation handler selector by implementing the *IPolicyViolationHandlerSelector* interface and register it in your IoC-container. 
+ 
 
 ### Example policy violation handler
 ```csharp
@@ -56,6 +56,9 @@ You register your IoC-container by telling Fluent Security where to resolve inst
 ```csharp
 configuration.ResolveServicesUsing(type => ObjectFactory.GetAllInstances(type).Cast<object>());
 ```
+
+## I hate conventions... What do I do?
+If you don't like working with conventions you can create your very own policy violation handler selector by implementing the *IPolicyViolationHandlerSelector* interface and register it in your IoC-container. This will give you full control of what violation handler is selected and used when a violation occurs.
 
 That's it! Fluent Security will now use the appropriate violation handler when a policy violation occurs.
 Read more about [using Fluent Security with an IoC container](IoC-container-integration).
