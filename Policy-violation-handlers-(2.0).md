@@ -74,6 +74,9 @@ configuration.Advanced.Violations(violations =>
 ### IsHandledBy
 If you want handlers to be resolved from your IoC-container you should always use the ```IsHandledBy<T>()``` option. If you are not using an IoC-container or your handler has no dependencies, you can just as easily use ```IsHandledBy(() => handlerInstance)```.
 
+### Custom conventions
+By using ```violations.AddConvention(instance)``` you can add your own conventions to the mix. FluentSecurity will then use those conventions in the same way as the conventions provided by FluentSecurity. It is also possible to remove conventions using ```violations.RemoveConventions<TConvention>()``` or ```violations.RemoveConventions(predicate)```. If you need direct access to the conventions collection you can get to it using ```configuration.Advanced.Conventions```.
+
 ### A note about conventions and the order of execution
 
 It is important to remember that FluentSecurity adds all conventions at the beginning of the conventions list. **In essence, the last convention added will be executed first.**
