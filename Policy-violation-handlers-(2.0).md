@@ -81,6 +81,12 @@ It is important to remember that FluentSecurity adds all conventions at the begi
 ### Custom conventions
 By using ```violations.AddConvention(instance)``` you can add your own conventions (IPolicyViolationHandlerConvention) to the mix. FluentSecurity will then use those conventions in the same way as the conventions provided by FluentSecurity. It is also possible to remove conventions using ```violations.RemoveConventions<TConvention>()``` and ```violations.RemoveConventions(predicate)```. If you need direct access to the conventions collection you can get to it using ```configuration.Advanced.Conventions```.
 
+Below is a set of base classes provided by FluentSecurity to help you create your own conventions:
+
+* PolicyViolationHandlerFilterConvention
+* PolicyViolationHandlerTypeConvention
+* LazyInstancePolicyViolationHandlerConvention
+* LazyTypePolicyViolationHandlerConvention
 
 ## Registering your policy violation handlers in an IoC-container
 To get FluentSecurity to use resolve violation handlers from a container you first need to register them. The following examples use Jeremy Miller's excellent [StructureMap](http://structuremap.net/structuremap/) but you can use any container you want. Here's the steps you need to take:
