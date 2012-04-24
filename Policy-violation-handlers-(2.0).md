@@ -29,7 +29,7 @@ This conventions inspects the name of policy violation handlers and tries to mat
 So if you want to create a handler for your "*LocalOnlyPolicy*" the name of the handler must be "*LocalOnlyPolicyViolationHandler*". If you want a handler for the "*DenyAnonymousAccessPolicy*" you must name it "*DenyAnonymousAccessPolicyViolationHandler*".
 
 ### FindDefaultPolicyViolationHandlerByNameConvention
-
+This conventions inspects the name of policy violation handlers and tries to find a violation handler named "*DefaultPolicyViolationHandler*".
 
 ## Registering your policy violation handlers
 To get Fluent Security to use your custom violation handlers you need to register them. At this time, the only way to do this is by using an IoC-container. The following examples use Jeremy Miller's excellent [StructureMap](http://structuremap.net/structuremap/) but you can use any container you want. Here's the steps you need to take:
