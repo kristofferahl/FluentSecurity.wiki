@@ -66,7 +66,8 @@ In the following example we are using ```violations.Of(predicate)``` to specify 
 ```C#
 configuration.Advanced.Violations(violations =>
 {
-	violations.Of(policyResult => policyResult.PolicyType.BaseType == typeof(AdministratorPolicyBase)).IsHandledBy<AdministratorPolicyViolationHandler>();
+	violations.Of(policyResult => policyResult.PolicyType.BaseType == typeof(AdministratorPolicyBase))
+		.IsHandledBy<AdministratorPolicyViolationHandler>();
 });
 ```
 
