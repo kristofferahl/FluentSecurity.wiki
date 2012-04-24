@@ -49,9 +49,21 @@ Using this syntax adds a "*DefaultPolicyViolationHandlerIsInstanceConvention*" t
 **Note that specifying a default policy violation handler will replace any conflicting conventions related to default policy violation handlers** (DefaultPolicyViolationHandlerIsInstanceConvention, DefaultPolicyViolationHandlerIsOfTypeConvention, FindDefaultPolicyViolationHandlerByNameConvention).
 
 ## Overriding conventions
-The default conventions as described earlier are there to help you get started but FluentSecurity allows you to define your own conventions for how violation handlers are selected. It is important to remember that FluentSecurity adds all conventions at the beginning of the conventions list....
+The default conventions as described earlier are there to help you get started, but FluentSecurity allows you to define your own set of conventions for how violation handlers are selected.
 
-...
+```C#
+configuration.Advanced.Violations(violations =>
+{
+	violations.Of<DenyAnonymousAccessPolicy>().IsHandledBy<DenyAnonymousAccessPolicyViolationHandler>();
+	violations.Of<AdministratorsOnlyPolicy>().IsHandledBy(() => new AdministratorPolicyViolationHandler());
+});
+```
+
+In the example above we specify that violations of a *DenyAnonymousAccessPolicy* is handled by *DenyAnonymousAccessPolicyViolationHandler*. We also specify that violations of our custom policy *AdministratorsOnlyPolicy* is handled by an instance of *AdministratorPolicyViolationHandler*.
+
+If you want handlers to be resolved from your IoC-container you should always use the ```IsHandledBy\<T\>()``` option. If you are not using an IoC-container or your handler has no dependencies, you can just as easily use ```IsHandledBy(() => handlerInstance)```.
+
+It is important to remember that FluentSecurity adds all conventions at the beginning of the conventions list. In essence, the last convention added will be executed first.
 
 ## Registering your policy violation handlers
 To get Fluent Security to use your custom violation handlers you need to register them. At this time, the only way to do this is by using an IoC-container. The following examples use Jeremy Miller's excellent [StructureMap](http://structuremap.net/structuremap/) but you can use any container you want. Here's the steps you need to take:
@@ -59,7 +71,7 @@ To get Fluent Security to use your custom violation handlers you need to registe
 ### 1. Register the violation handlers in your container
 Below is an example of registering all violation handlers in the calling assembly using StructureMap.
 
-```csharp
+```C#
 public class WebRegistry : Registry
 {
 	public WebRegistry()
