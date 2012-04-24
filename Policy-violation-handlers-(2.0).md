@@ -74,7 +74,7 @@ configuration.Advanced.Violations(violations =>
 ### IsHandledBy
 If you want handlers to be resolved from your IoC-container you should always use the ```IsHandledBy<T>()``` option. If you are not using an IoC-container or your handler has no dependencies, you can just as easily use ```IsHandledBy(() => handlerInstance)```.
 
-### A note about conventions and order
+### A note about conventions and the order of execution
 
 It is important to remember that FluentSecurity adds all conventions at the beginning of the conventions list. **In essence, the last convention added will be executed first.**
 
