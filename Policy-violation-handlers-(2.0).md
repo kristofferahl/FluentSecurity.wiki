@@ -38,11 +38,13 @@ You can specify a default policy violation handler like this:
 configuration.DefaultPolicyViolationHandlerIs<MyDefaultPolicyViolationHandler>();
 ```
 
-This requires that the handler is registered in your IoC-container. If you are not using a container you can use this feature by also letting FluentSecurity know how to construct the handler.
+This option will add a DefaultPolicyViolationHandlerIsOfTypeConvention and requires that the handler is registered in your IoC-container. If you are not using a container you can use this feature by also letting FluentSecurity know how to construct the handler.
 
 ```C#
 configuration.DefaultPolicyViolationHandlerIs(() => new MyDefaultPolicyViolationHandler());
 ```
+
+Using this syntax adds a DefaultPolicyViolationHandlerIsInstanceConvention to the configuration.
 
 **Note that specifying a default policy violation handler will replace any conflicting conventions related to default policy violation handlers** (DefaultPolicyViolationHandlerIsInstanceConvention, DefaultPolicyViolationHandlerIsOfTypeConvention, FindDefaultPolicyViolationHandlerByNameConvention).
 
