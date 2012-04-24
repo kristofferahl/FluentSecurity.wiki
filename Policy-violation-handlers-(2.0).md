@@ -4,7 +4,10 @@
 When a policy is violated, FluentSecurity will by default throw a *PolicyViolationException*. The PolicyViolationException contains a message, the type of policy that was violated as well as the PolicyResult returned by the policy. While it is possible to catch the exception in your application and deal with it any way you want, there are better ways to handle policy violations. By creating handlers (**IPolicyViolationHandler**) you get the benefit of handling violations in small, focused classes that can easily be tested. **You can have as many violation handlers as you want to or use a single handler for all violations**. All you need to do is to create them and let FluentSecurity know how you want violations to be handled. You do this using conventions (see "Conventions" section below).
 
 ## Creating a policy violation handler
-Create a class and implement the **IPolicyViolationHandler** interface. There's really not much you have to do. The only requirement is that you return an ActionResult of some kind. Any class inheriting from ActionResult can be returned so HttpUnauthorizedResult, JsonResult, RedirectResult and ViewResult will all work. More about ActionResult's can be found here: http://msdn.microsoft.com/en-us/library/system.web.mvc.actionresult.aspx
+Create a class and implement the **IPolicyViolationHandler** interface. There's really not much you have to do. The only requirement is that you return an ActionResult of some kind. Any class inheriting from ActionResult can be returned. So HttpUnauthorizedResult, JsonResult, RedirectResult and ViewResult will all work! More about ActionResult's can be found here: http://msdn.microsoft.com/en-us/library/system.web.mvc.actionresult.aspx
+
+## Conventions
+FluentSecurity uses conventions to select the appropriate violation handler when a policy violation occurs. It will loop through the applied conventions (*IPolicyViolationHandlerConvention*) returning the first ActionResult returned by a convetion. So if a convention returns null FluentSecurity moves on to the next convention.
 
 ### Naming your handler
 Fluent Security uses a naming convention to locate the correct policy violation handler. Name your handler according to this format: **\<PolicyName\>ViolationHandler.**
