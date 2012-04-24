@@ -31,6 +31,19 @@ So if you want to create a handler for your "*LocalOnlyPolicy*" the name of the 
 ### FindDefaultPolicyViolationHandlerByNameConvention
 This conventions inspects the name of policy violation handlers and tries to find a handler named "*DefaultPolicyViolationHandler*".
 
+## Specifying a default violation handler
+You can specify a default policy violation handler like this:
+
+```C#
+configuration.DefaultPolicyViolationHandlerIs<MyDefaultPolicyViolationHandler>();
+```
+
+This requires that the handler is registered in your IoC-container. If you are not using a container you can still specify a default handler by also letting FluentSecurity know how to construct the handler.
+
+```C#
+configuration.DefaultPolicyViolationHandlerIs(() => new MyDefaultPolicyViolationHandler());
+```
+
 ## Registering your policy violation handlers
 To get Fluent Security to use your custom violation handlers you need to register them. At this time, the only way to do this is by using an IoC-container. The following examples use Jeremy Miller's excellent [StructureMap](http://structuremap.net/structuremap/) but you can use any container you want. Here's the steps you need to take:
 
