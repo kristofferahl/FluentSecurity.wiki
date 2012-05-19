@@ -23,3 +23,5 @@ If you are new to Fluent Security, you can find the [getting started guide](http
 * [MVC3 Security: A Fluent Way](http://craigsdevspace.wordpress.com/2011/07/08/mvc3-security-a-fluent-way/)
 * [Fluent security with VB.Net](http://blogs.lessthandot.com/index.php/WebDev/ServerProgramming/ASPNET/fluent-security-with-vb-net)
 * [Implement secure ASP.NET MVC applications](http://www.codeproject.com/KB/web-security/ASPNET-MVC-Security.aspx)
+* [Secure your web app fluently](http://marcofranssen.nl/2012/05/18/secure-your-web-app-fluently/)
+* [FluentSecurity + MvcSiteMapProvider = Better .Net Security Management](http://www.revium.com.au/articles/sandbox/fluentsecurity-mvcsitemapprovider-better-net-security-management/)
