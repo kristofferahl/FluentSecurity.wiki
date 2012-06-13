@@ -24,22 +24,24 @@ git checkout -b hotfix-abc master
 
 ## Before sending the pull request
 
-1. Pull in changes to your `develop` branch from the official repository.
+1. Pull changes from upstream (the official repository) to your `develop` branch.
 ```
 git checkout develop
 git pull upstream/develop
 ```
 
-2. Rebase your feature branch against develop.
+2. Rebase your branch from develop.
 ```
-git checkout my-feature-branch
+git checkout feature-abc
 git rebase develop
 ```
-3. Finally, merge in you feature branch to `develop`
+
+3. Finally, merge the feature branch into `develop`
 ```
 git checkout develop
-git merge --no-ff my-feature-branch
+git merge --no-ff feature-abc
 ```
 
 ## Pull request
-Now you can do the pull request against the official develop branch. [Read more about pull-requests here.](https://help.github.com/articles/using-pull-requests)
+You're now ready to do a pull request. Make sure the pull-request has the correct destination branch. If it is a feature branch the destination should be `develop` and if it is a hotfix branch you should target the `master` branch.  
+[Read more about pull-requests here.](https://help.github.com/articles/using-pull-requests)
