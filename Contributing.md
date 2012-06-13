@@ -7,7 +7,7 @@ Missing a feature or just want to help out? To maximize the chances of getting y
 ```
 git checkout -b feature-abc develop
 ```
-3. To ensure you have a working branch you should start by running `Build.bat` located in the root directory of the repository. This will create the `CommonAssemblyInfo.cs` and run all unit tests. If all goes well you are now set up to work.
+3. To make sure you have a "working" copy of the project you should start by running `Build.bat` located in the root directory of the repository. This will create the `CommonAssemblyInfo.cs` and run all unit tests. If all goes well you are now set up to work.
 
 ## Work, work, work...
 * Please, try to keep your changes small and focused. Small commits are preferred.
