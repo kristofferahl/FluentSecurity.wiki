@@ -33,4 +33,4 @@ git merge --no-ff my-feature-branch
 ```
 
 ## Pull request
-Now you can do the pull request against the official develop branch. [Read more here](https://help.github.com/articles/using-pull-requests)
+Now you can do the pull request against the official develop branch. [Read more about pull-requests here.](https://help.github.com/articles/using-pull-requests)
