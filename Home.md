@@ -10,11 +10,10 @@ If you are new to Fluent Security, you can find the [getting started guide](http
 
 **Having trouble reading the docs?** Try [reading the docs on github](https://github.com/kristofferahl/FluentSecurity/wiki).
 
-## Release notes
-[Release notes for Fluent Security](wiki/Release-notes)
-
-## Roadmap
-[Roadmap for Fluent Security](wiki/Roadmap)
+## The project
+* [Release notes for Fluent Security](wiki/Release-notes)
+* [Roadmap for Fluent Security](wiki/Roadmap)
+* [Contributing to FluentSecurity](wiki/Contributing)
 
 ## Resources
 
