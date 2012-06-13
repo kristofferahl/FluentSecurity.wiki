@@ -4,7 +4,6 @@ Missing a feature or just want to help out? To maximize the chances of getting y
 ## Setting up 
 1. Fork the project and add an upstream. [More info](https://help.github.com/articles/fork-a-repo).
 2. Create a `feature` branch from the `develop` branch:
-
 ```
 git checkout -b my-feature-branch develop
 ```
