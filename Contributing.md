@@ -10,9 +10,9 @@ git checkout -b feature-abc develop
 ```
 **Hotfix branch**
 ```
-[Read more about the branching model we use here](http://nvie.com/posts/a-successful-git-branching-model/)
 git checkout -b fix-abc develop
 ```
+[Read more about the branching model we use here](http://nvie.com/posts/a-successful-git-branching-model/)
 3. To make sure you have a "working" copy of the project you should start by running `Build.bat` located in the root directory of the repository. This will create the `CommonAssemblyInfo.cs` and run all unit tests. If all goes well you are now set up to work.
 
 ## Work, work, work...
