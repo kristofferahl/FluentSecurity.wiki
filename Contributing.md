@@ -4,11 +4,11 @@ Missing a feature or just want to help out? To maximize the chances of getting y
 ## Setting up 
 1. Fork the project and add an upstream for (https://github.com/kristofferahl/FluentSecurity.git). [More info about forking](https://help.github.com/articles/fork-a-repo).
 2. Create a `feature` or `hotfix` branch.  
-**Feature branch**
+**Feature branch** - Created from the develop branch
 ```
 git checkout -b feature-abc develop
 ```
-**Hotfix branch**
+**Hotfix branch** - Created from the master branch
 ```
 git checkout -b hotfix-abc master
 ```
