@@ -13,7 +13,7 @@ If you are new to Fluent Security, you can find the [getting started guide](http
 ## The project
 * [Release notes for Fluent Security](wiki/Release-notes)
 * [Roadmap for Fluent Security](wiki/Roadmap)
-* [Contributing to FluentSecurity](wiki/Contributing)
+* [Contributing to Fluent Security](wiki/Contributing)
 
 ## Resources
 
