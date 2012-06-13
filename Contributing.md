@@ -15,22 +15,19 @@ git checkout -b my-feature-branch develop
 * Do your work in the open. Share your ideas with the community as early as possible.
 
 ## Before sending the pull request
-1. Pull in changes to your `develop` branch from the official repository.
 
+1. Pull in changes to your `develop` branch from the official repository.
 ```
 git checkout develop
 git pull upstream/develop
 ```
 
 2. Rebase your feature branch against develop.
-
 ```
 git checkout my-feature-branch
 git rebase develop
 ```
-
 3. Finally, merge in you feature branch to `develop`
-
 ```
 git checkout develop
 git merge --no-ff my-feature-branch
