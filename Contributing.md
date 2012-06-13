@@ -3,9 +3,15 @@ Missing a feature or just want to help out? To maximize the chances of getting y
 
 ## Setting up 
 1. Fork the project and add an upstream. [More info](https://help.github.com/articles/fork-a-repo).
-2. Create a `feature` or `fix` branch based on the `develop` branch:
+2. Create a `feature` or `hotfix` branch based on the `develop` branch.  
+**Feature branch**
 ```
 git checkout -b feature-abc develop
+```
+**Hotfix branch**
+```
+[Read more about the branching model we use here](http://nvie.com/posts/a-successful-git-branching-model/)
+git checkout -b fix-abc develop
 ```
 3. To make sure you have a "working" copy of the project you should start by running `Build.bat` located in the root directory of the repository. This will create the `CommonAssemblyInfo.cs` and run all unit tests. If all goes well you are now set up to work.
 
