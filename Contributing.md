@@ -11,7 +11,7 @@ git checkout -b feature-abc develop
 
 ## Work, work, work...
 * Please, try to keep your changes small and focused. Small commits are preferred.
-* Write tests! Nothing more to say really.
+* Write tests!
 * Write proper commit messages! Commit messages should be helpful to others.
 * Do your work in the open. Share your ideas with the community as early as possible.
 
