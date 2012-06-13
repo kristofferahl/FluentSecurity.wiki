@@ -2,7 +2,8 @@
 Missing a feature or just want to help out? To maximize the chances of getting your pull-request accepted, please take a moment to read this guide on how to contribute to FluentSecurity.
 
 ## Setting up 
-1. Fork the project and add an upstream for (https://github.com/kristofferahl/FluentSecurity.git). You can find [more info about forking](https://help.github.com/articles/fork-a-repo) on github help pages.
+1. Fork the project and add an upstream for (https://github.com/kristofferahl/FluentSecurity.git).  
+You can find [more info about forking](https://help.github.com/articles/fork-a-repo) on github help pages.
 2. Create a `feature` or `hotfix` branch.  
 **Feature branch** - Created from the develop branch
 ```
