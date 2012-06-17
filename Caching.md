@@ -58,7 +58,7 @@ When used, the policy result of a policy will be cached for the duration of the 
 ...
 
 ## Cache key providers - Vary by parameter
-...
+If you have policy that you want to cache the result of but you need the result to vary by some parameter you can do this by implementing the ```ICacheKeyProvider``` interface. ICacheKeyProvider has a single method named Get that returns a string. The string can be whatever you want but should represent the unique combination of the parameters your policy is working with.
 
 ## Defaults
 It is possible to change the **default cache lifecycle** from **DoNotCache** to one of the other options (see "Cache lifecycles"). This is useful when you find yourself setting roughly the same cache lifecycle for all policies. This way you only need to specify the deviations from that default.
