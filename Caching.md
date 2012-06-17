@@ -33,7 +33,7 @@ configuration.For<TController>().Cache<TPolicy>(Cache.PerHttpRequest)
 ```
 
 ## How it works
-The first time a policy is enforced it will produce a PolicyResult indicating failure or success. By using the new caching feature you can choose to cache that result for future use. FluentSecurity supports 3 cache lifecycles (DoNotCache, PerHttpRequest, PerHttpSession).
+The first time a policy is enforced it will produce a PolicyResult indicating failure or success. By using the new caching feature you can choose to cache that result for future use. To enable this you need to create a cache strategy (see the configuration section for examples). FluentSecurity supports 3 cache lifecycles (DoNotCache, PerHttpRequest, PerHttpSession).
 
 ## Cache lifecycles
 
