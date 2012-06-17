@@ -45,3 +45,6 @@ When used, the policy result of a policy will be cached for the duration of the 
 
 ### PerHttpSession
 When used, the policy result of a policy will be cached for the duration of the current **HTTP session**. When a new HTTP session starts the policy will be executed once again.
+
+## Cache key providers - Vary by parameter
+...
