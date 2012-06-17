@@ -14,8 +14,26 @@ Caching is always dangerous water and it is really easy to get bitten by it. Mak
 4. ... if you are using Fluent Security to hide content in your views (navigation links, sections of content etc.)
 5. **... know really what you are doing!**
 
+## Configuration
+There are 3 ways of applying a cache strategy for a policy type.
+
+**Chainging on policy extension methods**
+```C#
+configuration.For<TController>().DenyAnonymousAccess().CachePerHttpRequest()
+```
+
+**Chainging on AddPolicy\<T\>()**
+```C#
+configuration.For<TController>().AddPolicy<TPolicy>().CachePerHttpRequest()
+```
+
+**Setting the cache strategy for a policy**
+```C#
+configuration.For<TController>().Cache<TPolicy>(Cache.PerHttpRequest)
+```
+
 ## How it works
-The first time a policy is enforced it will produce a PolicyResult indicating failure or success. By using the new caching feature you can choose to cache that result for future reference. FluentSecurity supports 3 cache lifecycles (DoNotCache, PerHttpRequest, PerHttpSession).
+The first time a policy is enforced it will produce a PolicyResult indicating failure or success. By using the new caching feature you can choose to cache that result for future use. FluentSecurity supports 3 cache lifecycles (DoNotCache, PerHttpRequest, PerHttpSession).
 
 ## Cache lifecycles
 
