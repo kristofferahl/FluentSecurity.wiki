@@ -4,14 +4,14 @@ Missing a feature or just want to help out? To maximize the chances of getting y
 ## Setting up 
 1. Fork the project and add an upstream for (https://github.com/kristofferahl/FluentSecurity.git).  
 You can find [more info about forking](https://help.github.com/articles/fork-a-repo) on github's help pages.
-2. Create a `feature` or `hotfix` branch.  
+2. Create a `feature` or `fix` branch.  
 **Feature branch** - Created from the develop branch
 ```
 git checkout -b feature-abc develop
 ```
 **Hotfix branch** - Created from the master branch
 ```
-git checkout -b hotfix-abc master
+git checkout -b fix-abc master
 ```
 [Read more about the branching model we use here](http://nvie.com/posts/a-successful-git-branching-model/)
 3. To make sure you have a "working" copy of the project you should start by running `Build.bat` located in the root directory of the repository. This will create the `CommonAssemblyInfo.cs` and run all unit tests. If all goes well you are now set up to work.
