@@ -8,11 +8,11 @@ Caching is always dangerous water and it is really easy to get bitten by it. Mak
 
 **This feature is for you if you...**
 
-1. ... if you are using custom policies that call external services (databases, web services etc.)
-2. ... if you are doing database calls to check if a user is authenticed
-3. ... if you are doing database calls to get the roles of a user
-4. ... if you are using Fluent Security to hide content in your views (navigation links, sections of content etc.)
-5. **... know really what you are doing!**
+1. ... are using custom policies that call external services (databases, web services etc.)
+2. ... are doing database calls to check if a user is authenticed
+3. ... are doing database calls to get the roles of a user
+4. ... are using Fluent Security to hide content in your views (navigation links, sections of content etc.)
+5. **... really know what you are doing!**
 
 ## Configuration
 There are 3 ways of applying a cache strategy for a policy type.
