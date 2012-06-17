@@ -16,3 +16,14 @@ Caching is always dangerous water and it is really easy to get bitten by it. Mak
 
 ## How it works
 The first time a policy is enforced it will produce a PolicyResult indicating failure or success. By using the new caching feature you can choose to cache that result for future reference. FluentSecurity supports 3 cache lifecycles (DoNotCache, PerHttpRequest, PerHttpSession).
+
+## Cache lifecycles
+
+### DoNotCache
+This is an easy one. When used, results will not be cached for that policy type.
+
+### PerHttpRequest
+When used, the policy result of a policy will be cached for the duration of the current **HTTP request**. When a new HTTP request is made the policy will be executed once again.
+
+### PerHttpSession
+When used, the policy result of a policy will be cached for the duration of the current **HTTP session**. When a new HTTP session starts the policy will be executed once again.
