@@ -59,3 +59,11 @@ When used, the policy result of a policy will be cached for the duration of the 
 
 ## Cache key providers - Vary by parameter
 ...
+
+## Defaults
+It is possible to change the **default cache lifecycle** from **DoNotCache** to one of the other options (see "Cache lifecycles"). This is useful when you find yourself setting roughly the same cache lifecycle for all policies. This way you only need to specify the deviations from that default.
+
+**Here's how you change the default cache lifecycle**
+```C#
+configuration.Advanced.SetDefaultResultsCacheLifecycle(Cache.PerHttpRequest);
+```
