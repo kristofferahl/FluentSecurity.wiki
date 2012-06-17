@@ -37,7 +37,7 @@ The first time a policy is enforced it will produce a PolicyResult indicating fa
 
 ## Cache lifecycles
 
-### DoNotCache
+### DoNotCache (default)
 This is an easy one. When used, results will not be cached for that policy type.
 
 ### PerHttpRequest
