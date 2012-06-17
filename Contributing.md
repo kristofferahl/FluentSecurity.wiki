@@ -6,11 +6,11 @@ Missing a feature or just want to help out? To maximize the chances of getting y
 You can find [more info about forking](https://help.github.com/articles/fork-a-repo) on github's help pages.
 2. Create a `feature` or `fix` branch.  
 **Feature branch** - Created from the develop branch
-```bash
+```C#
 git checkout -b feature-abc develop
 ```
 **Hotfix branch** - Created from the master branch
-```bash
+```C#
 git checkout -b fix-abc master
 ```
 [Read more about the branching model we use here](http://nvie.com/posts/a-successful-git-branching-model/)
@@ -25,23 +25,22 @@ git checkout -b fix-abc master
 ## Before sending the pull request
 
 1. Pull changes from upstream (the official repository) to your `develop` branch.
-```bash
+```C#
 git checkout develop
 git pull upstream/develop
 ```
 
 2. Rebase your branch from develop.
-```bash
+```C#
 git checkout feature-abc
 git rebase develop
 ```
 
 3. Finally, merge the feature branch into `develop`
-```bash
+```C#
 git checkout develop
 git merge --no-ff feature-abc
 ```
 
 ## Pull request
-You're now ready to do a pull request. Make sure the pull-request has the correct destination branch. If it is a feature branch the destination should be `develop` and if it is a hotfix branch you should target the `master` branch.  
-[Read more about pull-requests here.](https://help.github.com/articles/using-pull-requests)
+You're now ready to do a pull request. Make sure the pull-request has the correct destination branch. If it is a feature branch the destination should be `develop` and if it is a hotfix branch you should target the `master` branch. [Read more about pull-requests here.](https://help.github.com/articles/using-pull-requests)
