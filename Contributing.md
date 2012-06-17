@@ -6,11 +6,11 @@ Missing a feature or just want to help out? To maximize the chances of getting y
 You can find [more info about forking](https://help.github.com/articles/fork-a-repo) on github's help pages.
 2. Create a `feature` or `fix` branch.  
 **Feature branch** - Created from the develop branch
-```
+```bash
 git checkout -b feature-abc develop
 ```
 **Hotfix branch** - Created from the master branch
-```
+```bash
 git checkout -b fix-abc master
 ```
 [Read more about the branching model we use here](http://nvie.com/posts/a-successful-git-branching-model/)
@@ -25,19 +25,19 @@ git checkout -b fix-abc master
 ## Before sending the pull request
 
 1. Pull changes from upstream (the official repository) to your `develop` branch.
-```
+```bash
 git checkout develop
 git pull upstream/develop
 ```
 
 2. Rebase your branch from develop.
-```
+```bash
 git checkout feature-abc
 git rebase develop
 ```
 
 3. Finally, merge the feature branch into `develop`
-```
+```bash
 git checkout develop
 git merge --no-ff feature-abc
 ```
