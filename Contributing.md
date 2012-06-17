@@ -2,19 +2,26 @@
 Missing a feature or just want to help out? To maximize the chances of getting your pull-request accepted, please take a moment to read this guide on how to contribute to FluentSecurity.
 
 ## Setting up 
-1. Fork the project and add an upstream for (https://github.com/kristofferahl/FluentSecurity.git).  
+
+### 1) Fork the project
+Fork the project and add an upstream for (https://github.com/kristofferahl/FluentSecurity.git).  
 You can find [more info about forking](https://help.github.com/articles/fork-a-repo) on github's help pages.
-2. Create a `feature` or `fix` branch.  
+
+### 2) Create a branch
 **Feature branch** - Created from the develop branch
 ```C#
 git checkout -b feature-abc develop
 ```
+
 **Hotfix branch** - Created from the master branch
 ```C#
 git checkout -b fix-abc master
 ```
+
 [Read more about the branching model we use here](http://nvie.com/posts/a-successful-git-branching-model/)
-3. To make sure you have a "working" copy of the project you should start by running `Build.bat` located in the root directory of the repository. This will create the `CommonAssemblyInfo.cs` and run all unit tests. If all goes well you are now set up to work.
+
+### 3) Run setup script
+To make sure you have a "working" copy of the project you should start by running `Build.bat` located in the root directory of the repository. This will create the `CommonAssemblyInfo.cs` and run all unit tests. If all goes well you are now set up to work.
 
 ## Work, work, work...
 * Please, try to keep your changes small and focused. Small commits are preferred.
@@ -24,19 +31,22 @@ git checkout -b fix-abc master
 
 ## Before sending the pull request
 
-1. Pull changes from upstream (the official repository) to your `develop` branch.
+### 1) Pull
+Pull changes from upstream (the official repository) to your `develop` branch.
 ```C#
 git checkout develop
 git pull upstream/develop
 ```
 
-2. Rebase your branch from develop.
+### 2) Rebase
+Rebase your branch from develop.
 ```C#
 git checkout feature-abc
 git rebase develop
 ```
 
-3. Finally, merge the feature branch into `develop`
+### 3) Merge
+Finally, merge the feature branch into `develop`
 ```C#
 git checkout develop
 git merge --no-ff feature-abc
