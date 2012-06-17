@@ -2,3 +2,14 @@
 *(This feature will be introduced in v.2.0)*
 
 **NOTE: This document is a work in progress...**
+
+## Warning, advanced feature ahead
+Caching is always dangerous water and it is realy easy to get bitten by it. Make sure caching is something that you really need before you dip your toes in the water! Below is a checklist that can help you determine if you should take a swim or not.
+
+**This feature is for you if you...**
+
+1. ... if you are using custom policies that call external services (databases, web services etc.)
+2. ... if you are doing database calls to check if a user is authenticed
+3. ... if you are doing database calls to get the roles of a user
+4. ... if you are using FluentSecurity to hide content in your views (navigation links, sections of content etc.)
+5. **... know really what you are doing!**
