@@ -11,5 +11,8 @@ Caching is always dangerous water and it is really easy to get bitten by it. Mak
 1. ... if you are using custom policies that call external services (databases, web services etc.)
 2. ... if you are doing database calls to check if a user is authenticed
 3. ... if you are doing database calls to get the roles of a user
-4. ... if you are using FluentSecurity to hide content in your views (navigation links, sections of content etc.)
+4. ... if you are using Fluent Security to hide content in your views (navigation links, sections of content etc.)
 5. **... know really what you are doing!**
+
+## How it works
+The first time a policy is enforced it will produce a PolicyResult indicating failure or success. By using the new caching feature you can choose to cache that result for future reference. FluentSecurity supports 3 cache lifecycles (DoNotCache, PerHttpRequest, PerHttpSession).
