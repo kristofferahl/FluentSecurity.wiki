@@ -24,3 +24,4 @@ If you are new to Fluent Security, you can find the [getting started guide](http
 * [Implement secure ASP.NET MVC applications](http://www.codeproject.com/KB/web-security/ASPNET-MVC-Security.aspx)
 * [Secure your web app fluently](http://marcofranssen.nl/2012/05/18/secure-your-web-app-fluently/)
 * [FluentSecurity + MvcSiteMapProvider = Better .Net Security Management](http://www.revium.com.au/articles/sandbox/fluentsecurity-mvcsitemapprovider-better-net-security-management/)
+* [Setting Up FluentSecurity to Use Ninject for Dependency Resolution](http://blog.marius-schulz.net/setting-up-fluentsecurity-to-use-ninject-for-dependency-resolution)
