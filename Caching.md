@@ -47,15 +47,18 @@ When used, the policy result of a policy will be cached for the duration of the 
 ## Cache levels
 
 ### ControllerAction
-Enables you to store a PolicyResult using the controller, action and policy as the key.
+When used, the policy result of a policy will be cached using the controller, action and policy as the key.
+
 Cache key format: ```PolicyResult_ControllerName_ActionName_PolicyName```
 
 ### Controller
-Enables you to store a PolicyResult using the controller and policy as the key.
+When used, the policy result of a policy will be cached using the controller and policy as the key.
+
 Cache key format: ```PolicyResult_ControllerName_*_PolicyName```
 
 ### Policy
-Enables you to store a PolicyResult using the policy as the key.
+When used, the policy result of a policy will be cached using the policy as the key.
+
 Cache key format: ```PolicyResult_*_*_PolicyName```
 
 ## Cache keys
