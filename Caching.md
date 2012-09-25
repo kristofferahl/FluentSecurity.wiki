@@ -48,12 +48,15 @@ When used, the policy result of a policy will be cached for the duration of the 
 
 ### ControllerAction
 ...
+Example: ```PolicyResult_ControllerName_ActionName_PolicyName```
 
 ### Controller
 ...
+Example: ```PolicyResult_ControllerName_*_PolicyName```
 
 ### Policy
 ...
+Example: ```PolicyResult_*_*_PolicyName```
 
 ## Cache keys
 Cache keys are generated based on the following parameters:
@@ -61,6 +64,8 @@ Cache keys are generated based on the following parameters:
 * Action name
 * Policy name (including namespace)
 * Cache key providers (see below section)
+
+The parameters that will be used to create a cache key is controlled by the cache level (see Cache levels).
 
 **Cache keys are unique / lifecycle.** This means that the same cache key can exist in all of them at the same time. It gives you full control over the lifecycle of a PolicyResult and how hard or loose you want to be with sharing that result with other controller actions.
 
