@@ -55,6 +55,13 @@ When used, the policy result of a policy will be cached for the duration of the 
 ### Policy
 ...
 
+## Cache keys
+Cache keys are generated based on the following parameters:
+* Controller name (including namespace)
+* Action name
+* Policy name (including namespace)
+* Cache key providers (see below section)
+
 ## Cache key providers - Vary by parameter
 If you have policy that you want to cache the result of but you need the result to vary by some parameter you can do this by implementing the ```ICacheKeyProvider``` interface found in the Caching namespace. ICacheKeyProvider has a single method named Get that returns a string. The string can be whatever you want but should represent the unique combination of the parameters your policy is working with.
 
