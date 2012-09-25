@@ -62,6 +62,8 @@ Cache keys are generated based on the following parameters:
 * Policy name (including namespace)
 * Cache key providers (see below section)
 
+**Cache keys are unique / lifecycle.** This means that the same cache key can exist in all of them at the same time. It gives you full control over the lifecycle of a PolicyResult and how hard or loose you want to be with sharing that result with other controller actions.
+
 ## Cache key providers - Vary by parameter
 If you have policy that you want to cache the result of but you need the result to vary by some parameter you can do this by implementing the ```ICacheKeyProvider``` interface found in the Caching namespace. ICacheKeyProvider has a single method named Get that returns a string. The string can be whatever you want but should represent the unique combination of the parameters your policy is working with.
 
