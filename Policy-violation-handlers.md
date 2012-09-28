@@ -23,7 +23,11 @@ public class LocalOnlyPolicyViolationHandler : IPolicyViolationHandler
 ```
 
 ## Registering your policy violation handlers
-To get Fluent Security to use your custom violation handlers you need to register them. At this time, the only way to do this is by using an IoC-container. The following examples use Jeremy Miller's excellent [StructureMap](http://structuremap.net/structuremap/) but you can use any container you want. Here's the steps you need to take:
+To get Fluent Security to use your custom violation handlers you need to register them. At this time, there's two ways of doing this. Using an IoC-container or a factory.
+
+If you're not using an IoC-container you can follow the steps from [Mikael Eliasson's blog post](http://mikee.se/Archive.aspx/Details/fluentsecurity_without_an_ioc_container_20120928).
+
+The following examples use Jeremy Miller's excellent [StructureMap](http://structuremap.net/structuremap/) but you can use any container you want. Here's the steps you need to take:
 
 ### 1. Register the violation handlers in your container
 Below is an example of registering all violation handlers in the calling assembly using StructureMap.
