@@ -12,6 +12,9 @@ Caching is always dangerous water and it is really easy to get bitten by it. Mak
 4. ... are using Fluent Security to hide content in your views (navigation links, sections of content etc.)
 5. **... really know what you are doing!**
 
+## How it works
+The first time a policy is enforced it will produce a PolicyResult indicating failure or success. Using the new caching feature you can choose to cache that result for future use. To enable this you need to create a cache strategy (see the Configuration section for examples). FluentSecurity supports 3 cache lifecycles (DoNotCache, PerHttpRequest, PerHttpSession).
+
 ## Configuration
 There are 3 ways of applying a cache strategy for a policy type. The 3 syntaxes below will give you the same result.
 
@@ -30,9 +33,6 @@ configuration.For<TController>().AddPolicy<TPolicy>().CachePerHttpRequest()
 configuration.For<TController>().Cache<TPolicy>(Cache.PerHttpRequest)
 ```
 
-## How it works
-The first time a policy is enforced it will produce a PolicyResult indicating failure or success. By using the new caching feature you can choose to cache that result for future use. To enable this you need to create a cache strategy (see the configuration section for examples). FluentSecurity supports 3 cache lifecycles (DoNotCache, PerHttpRequest, PerHttpSession).
-
 ## Cache lifecycles
 
 ### DoNotCache *(default)*
@@ -45,18 +45,29 @@ When used, the policy result of a policy will be cached for the duration of the 
 When used, the policy result of a policy will be cached for the duration of the current **HTTP session**. When a new HTTP session starts the policy will be executed once again.
 
 ## Cache levels
+You can optionally set the cache level to control at what level a result is cached. The cache level is used when FluentSecurity creates the cache key that is used to cache the result (read more about Cache keys in the section below). FluentSecurity supports 3 cache levels (ControllerAction, Controller and Policy)
 
 ### ControllerAction
+```C#
+configuration.For<TController>().DenyAnonymousAccess().CachePerHttpRequest(By.ControllerAction)
+```
 When used, the policy result of a policy will be cached using the controller, action and policy as the key.
 
 Cache key format: ```PolicyResult_ControllerName_ActionName_PolicyName```
 
 ### Controller
+```C#
+configuration.For<TController>().DenyAnonymousAccess().CachePerHttpRequest(By.Controller)
+```
 When used, the policy result of a policy will be cached using the controller and policy as the key.
 
 Cache key format: ```PolicyResult_ControllerName_*_PolicyName```
 
 ### Policy
+
+```C#
+configuration.For<TController>().DenyAnonymousAccess().CachePerHttpRequest(By.Policy)
+```
 When used, the policy result of a policy will be cached using the policy as the key.
 
 Cache key format: ```PolicyResult_*_*_PolicyName```
@@ -68,7 +79,7 @@ Cache keys are generated based on the following parameters:
 * Policy name (including namespace)
 * Cache key providers (see below section)
 
-The parameters that will be used to create a cache key is controlled by the cache level (see Cache levels).
+The parameters that is used to create a cache key is controlled by the cache level (see Cache levels).
 
 **Cache keys are unique / lifecycle.** This means that the same cache key can exist in all of them at the same time. It gives you full control over the lifecycle of a PolicyResult and how hard or loose you want to be with sharing that result with other controller actions.
 
