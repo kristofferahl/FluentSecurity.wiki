@@ -13,7 +13,7 @@ Caching is always dangerous water and it is really easy to get bitten by it. Mak
 5. **... really know what you are doing!**
 
 ## Configuration
-There are 3 ways of applying a cache strategy for a policy type.
+There are 3 ways of applying a cache strategy for a policy type. The 3 syntaxes below will give you the same result.
 
 **Chainging on policy extension methods**
 ```C#
