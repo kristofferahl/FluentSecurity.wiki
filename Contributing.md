@@ -24,7 +24,8 @@ git checkout -b fix-abc master
 To make sure you have a "working" copy of the project you should start by running `Build.bat` located in the root directory of the repository. This will create the `CommonAssemblyInfo.cs` and run all unit tests. If all goes well you are now set up to work.
 
 ## Work, work, work...
-* Please, try to keep your changes small and focused. Small commits are preferred.
+* First, make sure Visual Studio is set to use tabs instead of spaces. Tools > Options > Text Editor > All Languages > Tabs. "Tab size" and "Indent size" should be 4. "Keep tabs" should be checked.
+* Keep your code changes small and focused. Small commits are preferred!
 * Write tests!
 * Write proper commit messages! Commit messages should be helpful to others.
 * Do your work in the open. Share your ideas with the community as early as possible.
