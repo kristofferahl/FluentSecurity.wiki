@@ -11,7 +11,7 @@ No releases planned...
  - IoC-support for policies
  - AddPolicy\<TSecurityPolicy>
  - Improved areas-support using registries
- - Bootstrapper package using Web Activator
+ - Bootstrapper package
  - ...
 
 [Add any feature requests or issues here](https://github.com/kristofferahl/FluentSecurity/issues)
