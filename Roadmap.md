@@ -6,12 +6,16 @@ No releases planned...
 
 ## 2.0.0
  - Caching of policy results
- - Custom and typed ISecurityContext
  - DefaultPolicyViolationHandler
  - IoC-support for policies
  - AddPolicy\<TSecurityPolicy>
- - Improved areas-support using registries
+ - Improved areas-support using profiles
+ - Support for ActionNameAttribute
+ - Support for base-controllers
+ - Custom and typed ISecurityContext
  - Bootstrapper package
+ - Improved support for using FluentSecurity without an IoC-container
+ - More extensionpoints
  - ...
 
 [Add any feature requests or issues here](https://github.com/kristofferahl/FluentSecurity/issues)
