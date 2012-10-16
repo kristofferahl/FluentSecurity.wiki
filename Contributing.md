@@ -23,8 +23,16 @@ git checkout -b fix-abc master
 ### 3) Run setup script
 To make sure you have a "working" copy of the project you should start by running `Build.bat` located in the root directory of the repository. This will create the `CommonAssemblyInfo.cs` and run all unit tests. If all goes well you are now set up to work.
 
+### 4) Setup tab settings in Visual Studio
+In FluentSecurity we use tabs instead of spaces. To make sure you have the correct setup, choose one of the following methods:
+
+#### 4.a) Using EditorConfig
+EditorConfig helps you manage the tab/spaces settings for Visual Studio. Download and install the Visual Studio plugin and you're done (http://visualstudiogallery.msdn.microsoft.com/c8bccfe2-650c-4b42-bc5c-845e21f96328). Read more about EditorConfig at http://editorconfig.org/.
+
+#### 4.b) Manuall configuration
+To make sure Visual Studio is set to use tabs instead of spaces you navigate to "Tools > Options > Text Editor > All Languages > Tabs". Set "Tab size" and "Indent size" to 4 and "Keep tabs" should be checked.
+
 ## Work, work, work...
-* First, make sure Visual Studio is set to use tabs instead of spaces. In the menu "Tools > Options > Text Editor > All Languages > Tabs" you set "Tab size" and "Indent size" to 4. "Keep tabs" should be checked.
 * Keep your code changes small and focused. Small commits are preferred!
 * Write tests!
 * Write proper commit messages! Commit messages should be helpful to others.
