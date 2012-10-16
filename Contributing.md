@@ -30,7 +30,7 @@ In FluentSecurity we use tabs instead of spaces. To make sure you have the corre
 EditorConfig helps you manage the tab/spaces settings for Visual Studio. Download and install the Visual Studio plugin and you're done (http://visualstudiogallery.msdn.microsoft.com/c8bccfe2-650c-4b42-bc5c-845e21f96328). Read more about EditorConfig at http://editorconfig.org/.
 
 #### 4.b) Manual configuration
-To make sure Visual Studio is set to use tabs instead of spaces you navigate to "Tools > Options > Text Editor > All Languages > Tabs". Set "Tab size" and "Indent size" to 4 and "Keep tabs" should be checked.
+To make sure Visual Studio is set to use tabs instead of spaces you navigate to "Tools > Options > Text Editor > All Languages > Tabs". Set "Tab size" and "Indent size" to 4. "Keep tabs" should be checked.
 
 ## Work, work, work...
 * Keep your code changes small and focused. Small commits are preferred!
