@@ -30,6 +30,6 @@ This method will locate controllers inheriting from the specified controller and
 If the controller specified is marked as abstract, only controllers inheriting from that controller will be secured. However, if the controller is not abstract, the specified controller will also be secured with the same policies.
 
 ### Additional assemblies
-By default it will only locate controllers in the same assembly as the base class lives in. If you need to scan a specific set of assemblies you can do this by passing in an array of assemblies to the method as seen below.
+By default FluentSecurity will only locate controllers in the assembly of the base class. If you need to scan a specific set of assemblies you can do this by passing in an array of assemblies to the method as demonstrated below.
 
 	ForAllControllersInheriting<TController>(assembly1, assembly2, assembly3)
