@@ -4,20 +4,38 @@
 FluentSecurity provides several options for securing controllers and their actions. You can choose to secure a single action or to secure a set of actions with just one line of code. Below we describe the methods available and how to use them.
 
 ## Securing a single controller action
+
 	For<TController>(action)
 
+Allows you to secure a single controller action.
+
 ## Securing a controller
+
 	For<TController>()
 
+Allows you to secure all controller actions of the specified controller.
+
 ## Securing all controllers
+
 	ForAllControllers()
 
+Allows you to secure all controller actions in the calling assembly.
+
 ## Securing all controllers in an assembly
+
 	ForAllControllersInAssembly(assembly)
+
+Allows you to secure all controller actions in the specified assembly.
+
 	ForAllControllersInAssemblyContainingType<TType>()
 
+Allows you to secure all controller actions in the assembly of the specified type.
+
 ## Securing all controllers in a namespace
+
 	ForAllControllersInNamespaceContainingType<TType>()
+
+Allows you to secure all controller actions in the namespace of the specified type.
 
 ## Securing all controllers inheriting a controller
 As of version 2.0 we support securing controllers based on inheritance.
