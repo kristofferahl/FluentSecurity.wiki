@@ -3,16 +3,33 @@
 
 FluentSecurity provides several options for securing controllers and their actions. You can choose to secure a single action or to secure a set of actions with just one line of code. Below we describe the methods available and how to use them.
 
-## For\<TController\>(action)
+## Securing a single controller action
+	For<TController>(action)
 
-## For\<TController\>()
+## Securing a controller
+	For<TController>()
 
-## ForAllControllers()
+## Securing all controllers
+	ForAllControllers()
 
-## ForAllControllersInAssembly(assembly)
+## Securing all controllers in an assembly
+	ForAllControllersInAssembly(assembly)
+	ForAllControllersInAssemblyContainingType<TType>()
 
-## ForAllControllersInAssemblyContainingType\<TType\>()
+## Securing all controllers in a namespace
+	ForAllControllersInNamespaceContainingType<TType>()
 
-## ForAllControllersInNamespaceContainingType\<TType\>()
+## Securing all controllers inheriting a controller
+As of version 2.0 we support securing controllers based on inheritance.
 
-## ForAllControllersInheriting\<TController\>()
+	ForAllControllersInheriting<TController>()
+
+This method will locate controllers inheriting from the specified controller and allows you to apply policies to all their actions (including inherited actions).
+
+### Abstract controllers
+If the controller specified is marked as abstract, only controllers inheriting from that controller will be secured. However, if the controller is not abstract, the specified controller will also be secured with the same policies.
+
+### Additional assemblies
+By default it will only locate controllers in the same assembly as the base class lives in. If you need to scan a specific set of assemblies you can do this by passing in an array of assemblies to the method as seen below.
+
+	ForAllControllersInheriting<TController>(assembly1, assembly2, assembly3)
