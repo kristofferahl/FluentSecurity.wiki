@@ -37,8 +37,8 @@ Allows you to secure all controller actions in the assembly of the specified typ
 
 Allows you to secure all controller actions in the namespace of the specified type.
 
-## Securing all controllers inheriting a controller
-As of version 2.0 we support securing controllers based on inheritance.
+## Securing controllers based on inheritance
+As of version 2.0 we support securing controllers based on inheritance (base/abstract controllers).
 
 	ForAllControllersInheriting<TController>()
 
