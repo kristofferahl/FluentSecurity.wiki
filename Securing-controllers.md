@@ -44,6 +44,13 @@ As of version 2.0 we support securing controllers based on inheritance.
 
 This method will locate controllers inheriting from the specified controller and allows you to apply policies to all their actions (including inherited actions).
 
+### Single inherited actions
+There is also an overload that allows you to secure a specific action of a base controller.
+
+	ForAllControllersInheriting<TController>(action)
+
+Using the syntax above will allow you to apply policies to the specifed action of the base controller and the controllers inheriting that action.
+
 ### Abstract controllers
 If the controller specified is marked as abstract, only controllers inheriting from that controller will be secured. However, if the controller is not abstract, the specified controller will also be secured with the same policies.
 
@@ -51,3 +58,4 @@ If the controller specified is marked as abstract, only controllers inheriting f
 By default FluentSecurity will only locate controllers in the assembly of the base class. If you need to scan a specific set of assemblies you can do this by passing in an array of assemblies to the method as demonstrated below.
 
 	ForAllControllersInheriting<TController>(assembly1, assembly2, assembly3)
+	ForAllControllersInheriting<TController>(action, assembly1, assembly2, assembly3)
