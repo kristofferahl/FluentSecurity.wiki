@@ -1,10 +1,10 @@
 # Future release notes for FluentSecurity 2.0
 
-**NOTE: These changes/features will not be available until version 2.0 is released.**
+**NOTE: These features are only available as pre-release nuget packages until the final version of FluentSecurity 2.0 is released.**
 
-- (**Fixed**) Fixed issue with invariant culture.
+- (**Fixed**) Fixed issue with invariant culture (thanks to tsvayer).
 - (**Fixed**) Fixed issue with RequireRolePolicy and RequireAllRolesPolicy resolving roles 3 times/execution.
-- (**Fixed**) Fixed spelling of ISecurityContext methods.
+- (**Fixed**) Fixed spelling of ISecurityContext methods (thanks to MariusSchulz).
 - (**Removed**) Removed RemovePoliciesFor from ConfigurationExpression. Use RemovePolicy on IPolicyContainer and IConventionPolicyContainer.
 - (**Removed**) Removed PolicyViolationException\<TSecurityPolicy\> as exceptions should be created based on PolicyResult.
 - (**Removed**) Removed PolicyExecutionMode and changed the default policy execution behavior to "stop on first violation".
@@ -20,6 +20,8 @@
 - (**Change**) Moved IWhatDoIHaveBuilder and DefaultWhatDoIHaveBuilder to Diagnostics namespace.
 - (**Change**) Moved DefaultPolicyAppender to Configuration namespace.
 - (**New**) Added support for using AllowAny to add an IgnorePolicy.
+- (**New**) Added support for using ActionNameAttribute (thanks to Chandu).
+- (**New**) Added support for securing controllers based on inheritance - Base controllers (thanks to Ridermansb).
 - (**New**) Exposed conventions through Conventions property on IAdvancedConfiguration and AdvancedConfiguration.
 
 ## Caching
