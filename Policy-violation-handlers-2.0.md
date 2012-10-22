@@ -1,4 +1,4 @@
-# Policy violation handlers (2.0)
+# Policy violation handlers 2.0
 *(Some of the features described in this document will be introduced in v.2.0)*
 
 When a policy is violated, FluentSecurity will by default throw a *PolicyViolationException*. The PolicyViolationException contains a message, the type of policy that was violated as well as the PolicyResult returned by the policy. While it is possible to catch the exception in your application and deal with it any way you want, there are better ways to handle policy violations. By creating handlers (**IPolicyViolationHandler**) you get the benefit of handling violations in small, focused classes that can easily be tested. **You can have as many violation handlers as you want to or use a single handler for all violations**. All you need to do is to create them and let FluentSecurity know how you want violations to be handled. You do this using conventions (see "Conventions" section below).
