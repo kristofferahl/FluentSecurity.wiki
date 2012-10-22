@@ -14,8 +14,8 @@ If you are new to FluentSecurity, you can find the [getting started guide](http:
 * [Diagnostics](Diagnostics)
 
 ## The project
-* [Release notes for FluentSecurity v.2.0](wiki/Release-notes-2.0)
-* [Roadmap for FluentSecurity](wiki/Roadmap)
-* [Contributing to FluentSecurity](wiki/Contributing)
+* [Release notes for FluentSecurity v.2.0](Release-notes-2.0)
+* [Roadmap for FluentSecurity](Roadmap)
+* [Contributing to FluentSecurity](Contributing)
 * [FluentSecurity - Official NuGet feed](http://nuget.org/packages/FluentSecurity)
 * [FluentSecurity - Nightlt builds NuGet feed](http://www.myget.org/gallery/fluentsecurity)
