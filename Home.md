@@ -1,6 +1,6 @@
 # Documentation
 
-If you are new to Fluent Security, you can find the [getting started guide](http://www.fluentsecurity.net/getting-started) on the [FluentSecurity website](http://www.fluentsecurity.net/).
+If you are new to FluentSecurity, you can find the [getting started guide](http://www.fluentsecurity.net/getting-started) on the [FluentSecurity website](http://www.fluentsecurity.net/).
 
 [Documenation for v.2.0](wiki/Documentation-2.0)
 
