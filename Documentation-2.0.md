@@ -1,5 +1,5 @@
 # Documentation 2.0
-*(Most of the features described in this document will be introduced in v.2.0)*
+*(Some of the features described in these documents will be part of FluentSecurity v.2.0)*
 
 If you are new to Fluent Security, you can find the [getting started guide](http://www.fluentsecurity.net/getting-started) on the [Fluent Security website](http://www.fluentsecurity.net/).
 
