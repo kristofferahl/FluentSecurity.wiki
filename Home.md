@@ -1,6 +1,6 @@
 # Documentation
 
-If you are new to Fluent Security, you can find the [getting started guide](http://www.fluentsecurity.net/getting-started) on the [Fluent Security website](http://www.fluentsecurity.net/).
+If you are new to Fluent Security, you can find the [getting started guide](http://www.fluentsecurity.net/getting-started) on the [FluentSecurity website](http://www.fluentsecurity.net/).
 
 [Documenation for v.2.0](wiki/Documentation-2.0)
 
@@ -13,10 +13,10 @@ If you are new to Fluent Security, you can find the [getting started guide](http
 **Having trouble reading the docs?** Try [reading the docs on github](https://github.com/kristofferahl/FluentSecurity/wiki).
 
 ## The project
-* [Release notes for Fluent Security](wiki/Release-notes)
-* [Release notes for Fluent Security v.2.0](wiki/Release-notes-2.0)
-* [Roadmap for Fluent Security](wiki/Roadmap)
-* [Contributing to Fluent Security](wiki/Contributing)
+* [Release notes for FluentSecurity](wiki/Release-notes)
+* [Release notes for FluentSecurity v.2.0](wiki/Release-notes-2.0)
+* [Roadmap for FluentSecurity](wiki/Roadmap)
+* [Contributing to FluentSecurity](wiki/Contributing)
 
 ## Resources
 
