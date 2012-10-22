@@ -1,7 +1,7 @@
 # Documentation 2.0
-*(Some of the features described in these documents will be part of FluentSecurity v.2.0)*
+*(Some of the features described in these documents are part of FluentSecurity v.2.0 and are only available as pre-release nuget packages)*
 
-If you are new to Fluent Security, you can find the [getting started guide](http://www.fluentsecurity.net/getting-started) on the [Fluent Security website](http://www.fluentsecurity.net/).
+If you are new to FluentSecurity, you can find the [getting started guide](http://www.fluentsecurity.net/getting-started) on the [FluentSecurity website](http://www.fluentsecurity.net/).
 
 * [Securing controllers](Securing-controllers)
 * [Policies](Policies)
@@ -9,6 +9,13 @@ If you are new to Fluent Security, you can find the [getting started guide](http
 * [Policy violation handlers](Policy-violation-handlers-2.0)
 * [Caching](Caching)
 * [SecurityContext](SecurityContext)
-* [Using Fluent Security with an IoC container](IoC-container-integration)
+* [Using FluentSecurity with an IoC container](IoC-container-integration)
 * [Testing - Verifying your configuration](Testing)
 * [Diagnostics](Diagnostics)
+
+## The project
+* [Release notes for FluentSecurity v.2.0](wiki/Release-notes-2.0)
+* [Roadmap for FluentSecurity](wiki/Roadmap)
+* [Contributing to FluentSecurity](wiki/Contributing)
+* [FluentSecurity - Official NuGet feed](http://nuget.org/packages/FluentSecurity)
+* [FluentSecurity - Nightlt builds NuGet feed](http://www.myget.org/gallery/fluentsecurity)
