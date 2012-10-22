@@ -26,3 +26,4 @@ If you are new to Fluent Security, you can find the [getting started guide](http
 * [Secure your web app fluently](http://marcofranssen.nl/2012/05/18/secure-your-web-app-fluently/)
 * [FluentSecurity + MvcSiteMapProvider = Better .Net Security Management](http://www.revium.com.au/articles/sandbox/fluentsecurity-mvcsitemapprovider-better-net-security-management/)
 * [Setting Up FluentSecurity to Use Ninject for Dependency Resolution](http://blog.marius-schulz.net/setting-up-fluentsecurity-to-use-ninject-for-dependency-resolution)
+* [FluentSecurity without IoC-container](http://mikee.se/Archive.aspx/Details/fluentsecurity_without_an_ioc_container_20120928)
