@@ -2,13 +2,13 @@
 
 If you are new to Fluent Security, you can find the [getting started guide](http://www.fluentsecurity.net/getting-started) on the [Fluent Security website](http://www.fluentsecurity.net/).
 
+[Documenation for v.2.0](wiki/Documentation-2.0)
+
 * [Policies](wiki/Policies)
 * [Policy violation handlers](wiki/Policy-violation-handlers)
 * [Using Fluent Security with an IoC container](wiki/IoC-container-integration)
 * [Testing - Verifying your configuration](wiki/Testing)
 * [Diagnostics](wiki/Diagnostics)
-
-[Documenation for v.2.0](wiki/Documentation-2.0)
 
 **Having trouble reading the docs?** Try [reading the docs on github](https://github.com/kristofferahl/FluentSecurity/wiki).
 
