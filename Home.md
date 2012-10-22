@@ -8,7 +8,7 @@ If you are new to Fluent Security, you can find the [getting started guide](http
 * [Testing - Verifying your configuration](wiki/Testing)
 * [Diagnostics](wiki/Diagnostics)
 
-**[Documenation for v.2.0](wiki/Documentation-2.0)**
+[Documenation for v.2.0](wiki/Documentation-2.0)
 
 **Having trouble reading the docs?** Try [reading the docs on github](https://github.com/kristofferahl/FluentSecurity/wiki).
 
