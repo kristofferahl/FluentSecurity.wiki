@@ -12,6 +12,7 @@ If you are new to Fluent Security, you can find the [getting started guide](http
 
 ## The project
 * [Release notes for Fluent Security](wiki/Release-notes)
+* [Release notes for Fluent Security v.2.0](wiki/Release-notes-2.0)
 * [Roadmap for Fluent Security](wiki/Roadmap)
 * [Contributing to Fluent Security](wiki/Contributing)
 
