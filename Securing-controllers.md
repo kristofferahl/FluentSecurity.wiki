@@ -59,3 +59,17 @@ By default FluentSecurity will only locate controllers in the assembly of the ba
 
 	ForAllControllersInheriting<TController>(assembly1, assembly2, assembly3)
 	ForAllControllersInheriting<TController>(action, assembly1, assembly2, assembly3)
+
+## Securing controllers actions based on predicate
+As of version 2.0 we support securing controllers actions based on a predicate.
+
+	ForActionsMatching(filter)
+
+In the following example we secure all actions in the calling assembly where the action name starts with the word "Delete".
+
+	configuration.ForActionsMatching(info => info.Action.StartsWith("Delete"))
+
+### Scanning specific assemblies
+By default, only the calling assembly is scanned. If you need to scan a specific set of assemblies, you can do so using the syntax below.
+
+	ForActionsMatching(filter, assembly1, assembly2, assembly3)
