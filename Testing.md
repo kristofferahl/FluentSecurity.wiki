@@ -32,3 +32,15 @@ The Verify extension returns an IEnumerable<ExpectationResult> with an expectati
 
 ## Recommendations
 When testing your security configuration **you should be very specific about your configuration expectations**. That way you can with confidence apply your policies using methods like ForAllControllersInAssembly in your configuration without the risk of doing something stupid. So instead of using the `Expect<TController>()` extension **you should in most cases be using the overload that lets you specify a controller action `Expect<TController>(x => x.SomeAction())`**.
+
+## Gotcha's
+If you're testing an **ASP.NET MVC 4** application, make sure you have added the appropriate assembly binding redirects to the App.config of your test project or you will get a ```System.TypeLoadException```.
+
+	<runtime>
+		<assemblyBinding xmlns="urn:schemas-microsoft-com:asm.v1">
+			<dependentAssembly>
+				<assemblyIdentity name="System.Web.Mvc" publicKeyToken="31bf3856ad364e35" />
+				<bindingRedirect oldVersion="0.0.0.0-4.0.0.0" newVersion="4.0.0.0" />
+			</dependentAssembly>
+		</assemblyBinding>
+	</runtime>
