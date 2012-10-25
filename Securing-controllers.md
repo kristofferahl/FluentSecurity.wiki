@@ -21,9 +21,9 @@ Allows you to secure all controller actions of the specified controller.
 
 Allows you to secure all controller actions in the calling assembly.
 
-## Securing all controllers in an assembly
+## Securing all controllers in the specified assemblies
 
-	ForAllControllersInAssembly(assembly)
+	ForAllControllersInAssembly(assembly1, assembly2, assembly3)
 
 Allows you to secure all controller actions in the specified assembly.
 
