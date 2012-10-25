@@ -42,7 +42,7 @@ As of version 2.0 we support securing controllers based on inheritance (base/abs
 
 	ForAllControllersInheriting<TController>()
 
-This method will locate controllers inheriting from the specified controller and allows you to apply policies to all their actions (including inherited actions).
+This method will locate controllers inheriting from the specified controller and allows you to apply policies to all their actions (including inherited actions). This also works for generic base controllers.
 
 ### Single inherited actions
 There is also an overload that allows you to secure a specific action of a base controller.
