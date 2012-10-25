@@ -67,13 +67,14 @@ As of version 2.0 we support securing controller actions based on a predicate.
 
 In the following example we secure all actions in the calling assembly where the action name starts with the word "Delete".
 
-	configuration.ForActionsMatching(info => info.Action.StartsWith("Delete"))
+	configuration.ForActionsMatching(info => info.ActionName.StartsWith("Delete"))
 
 ### ControllerActionInfo
 An object of type ControllerActionInfo is passed to the predicate and contains the following properties that you can base your predicate on:
 
-* Controller - The type of the controller being scanned.
-* Action - The action name of the current action method.
+* ControllerType - The type of the controller being scanned.
+* ActionName - The action name of the current action method.
+* ActionResultType - The return type of the current action method.
 
 ### Scanning specific assemblies
 By default, only the calling assembly is scanned. If you need to scan a specific set of assemblies, you can do so using the syntax below.
