@@ -61,7 +61,7 @@ By default FluentSecurity will only locate controllers in the assembly of the ba
 	ForAllControllersInheriting<TController>(action, assembly1, assembly2, assembly3)
 
 ## Securing controllers actions based on predicate
-As of version 2.0 we support securing controllers actions based on a predicate.
+As of version 2.0 we support securing controller actions based on a predicate.
 
 	ForActionsMatching(filter)
 
