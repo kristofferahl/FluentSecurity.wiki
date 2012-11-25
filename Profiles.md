@@ -11,11 +11,13 @@ This is the class you inherit from when creating a security profile. It requires
 ## Example profile
 Below is an example of a profile for securing an Admin area:
 
-	public class AdminAreaSecurityProfile : SecurityProfile
+```csharp
+public class AdminAreaSecurityProfile : SecurityProfile
+{
+	public override void Configure()
 	{
-		public override void Configure()
-		{
-			For<UserAdminController>().RequireRole(UserRole.Administrator)
-			For<BlogAdminController>().RequireRole(UserRole.Editor)
-		}
+		For<UserAdminController>().RequireRole(UserRole.Administrator)
+		For<BlogAdminController>().RequireRole(UserRole.Editor)
 	}
+}
+``` 
