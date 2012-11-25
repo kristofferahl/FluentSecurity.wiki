@@ -23,7 +23,7 @@ public class AdminAreaSecurityProfile : SecurityProfile
 ```
 
 ## Applying profiles
-The easies way to apply a profile is to call ApplyProfile fron your main configuration. In the example below we apply 2 profiles. One that handles securing the Admin area and one that handles securing the Blog area.
+The easies way to apply a profile is to call ApplyProfile from your main configuration. In the example below we apply 2 profiles. One that handles securing the Admin area and one that handles securing the Blog area.
 
 ```csharp
 SecurityConfigurator.Configure(configuration =>
