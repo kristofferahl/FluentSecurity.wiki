@@ -7,6 +7,7 @@ If you are new to FluentSecurity, you can find the [getting started guide](http:
 * [Policies](Policies)
 * [Custom policies](Custom-policies)
 * [Policy violation handlers](Policy-violation-handlers-2.0)
+* [Profiles](Profiles)
 * [Caching](Caching)
 * [SecurityContext](SecurityContext)
 * [Using FluentSecurity with an IoC container](IoC-container-integration)
