@@ -23,7 +23,7 @@ public class AdminAreaSecurityProfile : SecurityProfile
 ```
 
 ### Gotcha's
-In essence, SecurityProfile provides you with the same methods as in the nested closure of SecurityConfigurator.Configure with one difference. When inheriting from SecurityProfile, ForAllControllers refers to all the controllers located in the assembly where the profile is implemented.
+In essence, SecurityProfile provides you with the same methods as in the nested closure of SecurityConfigurator.Configure with only one difference. When inheriting from SecurityProfile, ForAllControllers refers to all the controllers located in the assembly where the profile is implemented.
 
 ## Applying profiles
 The easies way to apply a profile is to call ApplyProfile from your main configuration. In the example below we apply 2 profiles. One that handles securing the Admin area and one that handles securing the Blog area.
