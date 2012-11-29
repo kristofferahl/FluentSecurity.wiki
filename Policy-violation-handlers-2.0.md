@@ -121,6 +121,9 @@ Read more about [using Fluent Security with an IoC container](IoC-container-inte
 ## It's not working as expected... What do I do?
 If you don't like working with conventions you can create your very own policy violation handler selector by implementing the *IPolicyViolationHandlerSelector* interface and register it in your IoC-container. This will give you full control of what violation handler is selected and used when a violation occurs.
 
+## Accessing ISecurityContext data
+The PolicyViolationException that is passed to violation handlers contains a SecurityContext property. The ISecurityContext object has a Data property where you can put data to be consumed in a policies and violation handlers. By default it contains a route value dictionary that you can use to redirect the user to a controller action in the specific area where the violation occured. What you put in there and how you consume the data is up to you.
+
 ## Gotcha's
 * FluentSecurity uses conventions to locate the correct policy violation handler. See "Conventions".
 * Don't forget to bootstrap your IoC-container before trying to use it in FluentSecurity.
