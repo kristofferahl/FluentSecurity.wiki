@@ -16,6 +16,7 @@ No releases planned...
  - Bootstrapper package
  - Improved support for using FluentSecurity without an IoC-container
  - More extensionpoints
+ - Better diagnostics and debugging
  - ...
 
 [Add any feature requests or issues here](https://github.com/kristofferahl/FluentSecurity/issues)
