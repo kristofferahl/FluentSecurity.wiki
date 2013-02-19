@@ -6,8 +6,8 @@ Since the very early versions of Fluent Security it has had the ability to help 
 ## WhatDoIHave
 `SecurityConfiguration.Current.WhatDoIHave()` will return a string representing the current configuration. You could write the result to a console or choose to print it as HTML. The choice is yours.
 
-## Glimpse plugin
-Fluent Security has a plugin for Glimpse, the very popular, firebug-like framework, that lets you debug your server using a browser. The [FluentSecurity.Glimpse NuGet package](http://nuget.org/List/Packages/FluentSecurity.Glimpse) will provide a much more complete overview then the option mentioned above. Moving forward, all energy will go into extending this plugin rather then extending the WhatDoIHave method.
+## Glimpse tab
+Fluent Security has a plugin/tab for Glimpse, the very popular, firebug-like framework, that lets you debug your server using a browser. The [FluentSecurity.Glimpse NuGet package](http://nuget.org/List/Packages/FluentSecurity.Glimpse) will provide a much more complete overview then the option mentioned above. Moving forward, all energy will go into extending this plugin rather then extending the WhatDoIHave method.
 
 **Here's how you get started using the plugin**:
 
@@ -17,3 +17,6 @@ Fluent Security has a plugin for Glimpse, the very popular, firebug-like framewo
 * Go back to your main paige
 * Click the little eye in your bottom right corner
 * **Select the Fluent Security tab** and there you go...
+
+Below is a screenshot of what the Glimpse plugin looks like and show a little bit of what you can expect:
+![FluentSecurity Glimpse diagnostics tab](http://www.fluentsecurity.net/Content/Images/FluentSecurity-Glimpse-Diagnostics.png)
