@@ -7,7 +7,7 @@ Since the very early versions of FluentSecurity it has had the ability to help y
 `SecurityConfiguration.Current.WhatDoIHave()` will return a string representing the current configuration. You could write the result to a console or choose to print it as HTML. The choice is yours.
 
 ## Glimpse tab
-FluentSecurity has a plugin/tab for Glimpse, the very popular, firebug-like framework, that lets you debug your server using a browser. The [FluentSecurity.Glimpse NuGet package](http://nuget.org/List/Packages/FluentSecurity.Glimpse) will provide a much more complete overview then the option mentioned above. Moving forward, all energy will go into extending this plugin rather then extending the WhatDoIHave method. **This feature is not intended to be used in production as it might effect the performance of your application.**
+FluentSecurity has a plugin/tab for Glimpse, the very popular, firebug-like framework, that lets you debug your server using a browser. The [FluentSecurity.Glimpse NuGet package](http://nuget.org/List/Packages/FluentSecurity.Glimpse) will provide a much more complete overview then the option mentioned above. Moving forward, all energy will go into extending this plugin rather then extending the WhatDoIHave method. The FluentSecurity tab also hooks in to the diagnostics pipeline to help you debug your application. You can read more about the diagnostics pipeline below. **This feature is not intended to be used in production as it might effect the performance of your application.**
 
 **Here's how you get started using the plugin**:
 
@@ -28,11 +28,13 @@ If you need a little bit more control you can hook in to the FluentSecurity diag
 There are 3 types of events being published. All of them implement the ISecurityEvent interface that has a CorrelationId property, a Message property and a nullable CompletedInMilliseconds property. All events will have contain a message and a correlation id but only a select few contains timing results.
 
 #### ConfigurationEvent
+An event that occurs when FluentSecurity is being configured.
 
 #### RuntimeEvent
+An event that occurs during runtime execution of FluentSecurity.
 
 #### RuntimePolicyEvent
-
+An event that occurs during runtime execution of policies.
 
 ## Registering a listener
 There are 2 ways you can hook in to the pipeline. The first is by simply passing an action to the Register method of SecurityDoctor.
@@ -45,8 +47,9 @@ There are 2 ways you can hook in to the pipeline. The first is by simply passing
 		}
 	});
 
-In the action you can choose what type of events you are interested in by checking the type of the event (see the section on event types).
+In the action you can choose what type of events you are interested in by checking the type of the event (see the section on event types). FluentSecurity will catch any exceptions thrown in the action but you should not abuse this feature as it will slow down your application.
 
+### ISecurityEventListener
 The second way you can hook in to the pipeline is by implementing the ISecurityEventListener interface.
 
 	public class FluentSecurityGlimpseEventListener : ISecurityEventListener
