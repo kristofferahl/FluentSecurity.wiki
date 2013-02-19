@@ -20,3 +20,15 @@ Fluent Security has a plugin/tab for Glimpse, the very popular, firebug-like fra
 
 Below is a screenshot of what the Glimpse plugin looks like and show a little bit of what you can expect:
 ![FluentSecurity Glimpse diagnostics tab](http://www.fluentsecurity.net/Content/Images/FluentSecurity-Glimpse-Diagnostics.png)
+
+## Diagnostics pipeline
+If you need a little bit more control you can hook in to the FluentSecurity diagnostics pipeline. This will give you a stream of ISecurityEvent's that FluentSecurity publishes when, and only if, one or more listeners have been registered.
+
+### Event types
+There are 3 types of events being published. All of them implement the ISecurityEvent interface that has a CorrelationId property, a Message property and a nullable CompletedInMilliseconds property. All events will have contain a message and a correlation id but only a select few contains timing results.
+
+#### ConfigurationEvent
+
+#### RuntimeEvent
+
+#### RuntimePolicyEvent
