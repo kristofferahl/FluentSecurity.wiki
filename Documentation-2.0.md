@@ -12,7 +12,7 @@ If you are new to FluentSecurity, you can find the [getting started guide](http:
 * [SecurityContext](SecurityContext)
 * [Using FluentSecurity with an IoC container](IoC-container-integration)
 * [Testing - Verifying your configuration](Testing)
-* [Diagnostics](Diagnostics)
+* [Diagnostics](Diagnostics-2.0)
 
 ## The project
 * [Release notes for FluentSecurity v.2.0](Release-notes-2.0)
