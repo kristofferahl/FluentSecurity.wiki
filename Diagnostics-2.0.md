@@ -25,7 +25,7 @@ Below is a screenshot of what the Glimpse plugin looks like and show a little bi
 If you need a little bit more control you can hook in to the FluentSecurity diagnostics pipeline. This will give you a stream of ISecurityEvent's that FluentSecurity publishes when, and only if, one or more listeners have been registered. The events contain information about how FluentSecurity was configured and about what happens inside FluentSecurity during runtime. **This feature is not intended to be used in production as it might effect the performance of your application.**
 
 ### Event types
-There are 3 types of events being published. All of them implement the ISecurityEvent interface that has a CorrelationId property, a Message property and a nullable CompletedInMilliseconds property. All events will have contain a message and a correlation id but only a select few contains timing results.
+There are 3 types of events being published. All of them implement the ISecurityEvent interface that has a CorrelationId property, a Message property and a nullable CompletedInMilliseconds property. All events  contain a message and a correlation id but only a select few contains timing results.
 
 #### ConfigurationEvent
 An event that occurs when FluentSecurity is being configured.
@@ -60,7 +60,7 @@ The second way you can hook in to the pipeline is by implementing the ISecurityE
 		}
 	}
 
-If you choose this option, you are in charge of making sure your listener does not produce any exceptions or slow down the application. You can choose to regiter the listener manually using `SecurityDoctor.Register(new FluentSecurityGlimpseEventListener());` or let FluentSecurity scan the application base directory for classes implementing the ISecurityEventListener interface using `SecurityDoctor.ScanForEventListeners();`.
+If you choose this option, you are in charge of making sure your listener does not produce any exceptions or slow down the application. You can choose to register the listener manually using `SecurityDoctor.Register(new FluentSecurityGlimpseEventListener());` or let FluentSecurity scan the application base directory for classes implementing the ISecurityEventListener interface using `SecurityDoctor.ScanForEventListeners();`.
 
 ## Gotcha's
 - If you are interested in listening for ConfigurationEvent's you need to make sure your event listener is registered before you call SecurityConfigurator.Configure.
