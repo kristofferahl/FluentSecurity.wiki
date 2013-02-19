@@ -1,13 +1,13 @@
 *(Some of the features described in this document are part of FluentSecurity v.2.0 and are only available as pre-release nuget packages)*
 
 # Diagnostics
-Since the very early versions of Fluent Security it has had the ability to help you get a good overview of your configuration using the WhatDoIHave method on ISecurityConfiguration. We've also added a [Glimpse](http://getglimpse.com/) plugin that will give you a super awesome overview of your configuration. Here's how it all works.
+Since the very early versions of FluentSecurity it has had the ability to help you get a good overview of your configuration using the WhatDoIHave method on ISecurityConfiguration. We've also added a [Glimpse](http://getglimpse.com/) plugin that will give you a super awesome overview of your configuration. Here's how it all works.
 
 ## WhatDoIHave
 `SecurityConfiguration.Current.WhatDoIHave()` will return a string representing the current configuration. You could write the result to a console or choose to print it as HTML. The choice is yours.
 
 ## Glimpse tab
-Fluent Security has a plugin/tab for Glimpse, the very popular, firebug-like framework, that lets you debug your server using a browser. The [FluentSecurity.Glimpse NuGet package](http://nuget.org/List/Packages/FluentSecurity.Glimpse) will provide a much more complete overview then the option mentioned above. Moving forward, all energy will go into extending this plugin rather then extending the WhatDoIHave method.
+FluentSecurity has a plugin/tab for Glimpse, the very popular, firebug-like framework, that lets you debug your server using a browser. The [FluentSecurity.Glimpse NuGet package](http://nuget.org/List/Packages/FluentSecurity.Glimpse) will provide a much more complete overview then the option mentioned above. Moving forward, all energy will go into extending this plugin rather then extending the WhatDoIHave method. **This feature is not intended to be used in production as it might effect the performance of your application.**
 
 **Here's how you get started using the plugin**:
 
@@ -16,13 +16,13 @@ Fluent Security has a plugin/tab for Glimpse, the very popular, firebug-like fra
 * Navigte to glimpse.axd and make sure glimpse is turned on
 * Go back to your main paige
 * Click the little eye in your bottom right corner
-* **Select the Fluent Security tab** and there you go...
+* **Select the FluentSecurity tab** and there you go...
 
 Below is a screenshot of what the Glimpse plugin looks like and show a little bit of what you can expect:
 ![FluentSecurity Glimpse diagnostics tab](http://www.fluentsecurity.net/Content/Images/FluentSecurity-Glimpse-Diagnostics.png)
 
-## Diagnostics pipeline
-If you need a little bit more control you can hook in to the FluentSecurity diagnostics pipeline. This will give you a stream of ISecurityEvent's that FluentSecurity publishes when, and only if, one or more listeners have been registered.
+## Diagnostics pipeline (SecurityDoctor)
+If you need a little bit more control you can hook in to the FluentSecurity diagnostics pipeline. This will give you a stream of ISecurityEvent's that FluentSecurity publishes when, and only if, one or more listeners have been registered. The events contain information about how FluentSecurity was configured and about what happens inside FluentSecurity during runtime. **This feature is not intended to be used in production as it might effect the performance of your application.**
 
 ### Event types
 There are 3 types of events being published. All of them implement the ISecurityEvent interface that has a CorrelationId property, a Message property and a nullable CompletedInMilliseconds property. All events will have contain a message and a correlation id but only a select few contains timing results.
@@ -32,3 +32,32 @@ There are 3 types of events being published. All of them implement the ISecurity
 #### RuntimeEvent
 
 #### RuntimePolicyEvent
+
+
+## Registering a listener
+There are 2 ways you can hook in to the pipeline. The first is by simply passing an action to the Register method of SecurityDoctor.
+
+	SecurityDoctor.Register(e =>
+	{
+		if (e is RuntimePolicyEvent)
+		{
+			// Do something with the event here
+		}
+	});
+
+In the action you can choose what type of events you are interested in by checking the type of the event (see the section on event types).
+
+The second way you can hook in to the pipeline is by implementing the ISecurityEventListener interface.
+
+	public class FluentSecurityGlimpseEventListener : ISecurityEventListener
+	{
+		public void Handle(ISecurityEvent securityEvent)
+		{
+			// Do something with the event here
+		}
+	}
+
+If you choose this option, you are in charge of making sure your listener does not produce any exceptions or slow down the application.
+
+## Gotcha's
+- If you are interested in listening for ConfigurationEvent's you need to make sure your event listener is registered before you call SecurityConfigurator.Configure.
