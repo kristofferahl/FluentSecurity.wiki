@@ -11,7 +11,7 @@ If you are new to FluentSecurity, you can find the [getting started guide](http:
 * [Caching](Caching)
 * [SecurityContext](SecurityContext)
 * [Using FluentSecurity with an IoC container](IoC-container-integration)
-* [Testing - Verifying your configuration](Testing)
+* [Testing - Verifying your configuration](Testing-2.0)
 * [Diagnostics](Diagnostics-2.0)
 
 ## The project
