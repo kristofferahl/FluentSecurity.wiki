@@ -21,11 +21,11 @@ If you are new to FluentSecurity, you can find the [getting started guide](http:
 ## Resources
 
 ### Blog posts
-* [Securing an ASP.NET MVC Application using FluentSecurity](http://www.marius-schulz.net/blog/securing-an-aspnet-mvc-application-using-fluentsecurity)
+* [Securing an ASP.NET MVC Application using FluentSecurity](http://blog.mariusschulz.com/securing-an-aspnet-mvc-application-using-fluentsecurity)
 * [MVC3 Security: A Fluent Way](http://craigsdevspace.wordpress.com/2011/07/08/mvc3-security-a-fluent-way/)
 * [Fluent security with VB.Net](http://blogs.lessthandot.com/index.php/WebDev/ServerProgramming/ASPNET/fluent-security-with-vb-net)
 * [Implement secure ASP.NET MVC applications](http://www.codeproject.com/KB/web-security/ASPNET-MVC-Security.aspx)
-* [Secure your web app fluently](http://marcofranssen.nl/2012/05/18/secure-your-web-app-fluently/)
+* [Secure your web app fluently](http://marcofranssen.nl/secure-your-web-app-fluently/)
 * [FluentSecurity + MvcSiteMapProvider = Better .Net Security Management](http://www.revium.com.au/articles/sandbox/fluentsecurity-mvcsitemapprovider-better-net-security-management/)
-* [Setting Up FluentSecurity to Use Ninject for Dependency Resolution](http://blog.marius-schulz.net/setting-up-fluentsecurity-to-use-ninject-for-dependency-resolution)
+* [Setting Up FluentSecurity to Use Ninject for Dependency Resolution](http://blog.mariusschulz.com/setting-up-fluentsecurity-to-use-ninject-for-dependency-resolution)
 * [FluentSecurity without IoC-container](http://mikee.se/Archive.aspx/Details/fluentsecurity_without_an_ioc_container_20120928)
