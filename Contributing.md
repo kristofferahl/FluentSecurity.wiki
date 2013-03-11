@@ -21,7 +21,7 @@ git checkout -b fix-abc master
 [Read more about the branching model we use here](http://nvie.com/posts/a-successful-git-branching-model/)
 
 ### 3) Run setup script
-To make sure you have a "working" copy of the project you should start by running `Build.bat` located in the root directory of the repository. This will create the `CommonAssemblyInfo.cs` and run all unit tests. If all goes well you are now set up to work.
+To make sure you have a "working" copy of the project you should start by running `build-local.cmd` located in the root directory of the repository. This will create the `SharedAssemblyInfo.cs` and run all unit tests. If all goes well you are now set up to work.
 
 ### 4) Setup tab settings in Visual Studio
 In FluentSecurity we use tabs instead of spaces. To make sure you have the correct setup, choose one of the following methods:
