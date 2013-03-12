@@ -1,4 +1,4 @@
-# Contribute to Fluent Security
+# Contribute to FluentSecurity
 Missing a feature or just want to help out? To maximize the chances of getting your pull-request accepted, please take a moment to read this guide on how to contribute to FluentSecurity.
 
 ## Setting up 

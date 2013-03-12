@@ -112,15 +112,15 @@ public class WebRegistry : Registry
 }
 ```
 
-### 2. Register your IoC-container in Fluent Security
-You register your IoC-container by telling Fluent Security where to resolve instances from. Again, below is an example using StructureMap:
+### 2. Register your IoC-container in FluentSecurity
+You register your IoC-container by telling FluentSecurity where to resolve instances from. Again, below is an example using StructureMap:
 
 ```C#
 configuration.ResolveServicesUsing(type => ObjectFactory.GetAllInstances(type).Cast<object>());
 ```
 
-That's it! Fluent Security can now resolve violation handlers from your container when a policy violation occurs.
-Read more about [using Fluent Security with an IoC container](IoC-container-integration).
+That's it! FluentSecurity can now resolve violation handlers from your container when a policy violation occurs.
+Read more about [using FluentSecurity with an IoC container](IoC-container-integration).
 
 ## It's not working as expected... What do I do?
 If you don't like working with conventions you can create your very own policy violation handler selector by implementing the *IPolicyViolationHandlerSelector* interface and register it in your IoC-container. This will give you full control of what violation handler is selected and used when a violation occurs.

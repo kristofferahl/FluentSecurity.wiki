@@ -4,7 +4,7 @@ Having a security configuration is not of much use unless you can verify that it
 ## Verifying your configuration
 Start by installing FluentSecurity.TestHelper in your test project. Make sure you have reference your favourite unit testing framework. Next you'll want to add a test fixture of some kind that can hold your expectations.
 
-Before you can get to the current configuration you need to **make sure you have configured Fluent Security**. When that is out the way we can now get to the current configuration using **SecurityConfiguration.Current**.
+Before you can get to the current configuration you need to **make sure you have configured FluentSecurity**. When that is out the way we can now get to the current configuration using **SecurityConfiguration.Current**.
 
 Next we use the **Verify(expectations => {})** extensions method placing our expectations in the nested closure. Here's a short snippet of what that could look like using the Arrange, Act, Assert style:
 
