@@ -80,3 +80,34 @@ An object of type ControllerActionInfo is passed to the predicate and contains t
 By default, only the calling assembly is scanned. If you need to scan a specific set of assemblies, you can do so using the syntax below.
 
 	ForActionsMatching(filter, assembly1, assembly2, assembly3)
+
+## Async controllers
+As of version 2.0-beta1 we support securing async controllers with FluentSecurity.
+
+### APS.NET MVC 4
+If you are using MVC4 there are no extra steps you have to take in order for this to work.
+
+	public class LongRunningMvc4Controller : AsyncController
+	{
+		public async Task<ActionResult> Index()
+		{
+			...
+		}
+	}
+
+### ASP.NET MVC 3
+If you are using MVC3 you need to make sure you decorate the action you are securing with the ActionName attribute in order for FluentSecurity to figure out the name of the controller action.
+
+	public class LongRunningMvc3Controller : AsyncController
+	{
+		[ActionName("Index")]
+		public Task<ActionResult> IndexAsync()
+		{
+			...
+		}
+
+		public Task<ActionResult> IndexCompleted()
+		{
+			...
+		}
+	}
