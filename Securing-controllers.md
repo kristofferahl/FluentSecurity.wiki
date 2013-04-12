@@ -87,7 +87,7 @@ As of version 2.0-beta1 we support securing async controllers with FluentSecurit
 ### APS.NET MVC 4
 If you are using MVC4 there are no extra steps you have to take in order for this to work.
 
-	public class LongRunningMvc4Controller : AsyncController
+	public class LongRunningMvc4Controller : Controller
 	{
 		public async Task<ActionResult> Index()
 		{
@@ -106,7 +106,7 @@ If you are using MVC3 you need to make sure you decorate the action you are secu
 			...
 		}
 
-		public Task<ActionResult> IndexCompleted()
+		public ActionResult IndexCompleted()
 		{
 			...
 		}
