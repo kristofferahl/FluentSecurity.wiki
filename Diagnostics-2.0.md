@@ -62,9 +62,5 @@ The second way you can hook in to the pipeline is by implementing the ISecurityE
 
 If you choose this option, you are in charge of making sure your listeners do not produce any exceptions or slow down the application. You can choose to register the listener manually using `SecurityDoctor.Register(new FluentSecurityGlimpseEventListener());` or let FluentSecurity scan the application base directory for classes implementing the ISecurityEventListener interface using `SecurityDoctor.ScanForEventListeners();`.
 
-**By default, FluentSecurity will ignore any TypeLoadExceptions** occuring when scanning for event listeners. You can override this behavior by changing the default:
-
-	SecurityDoctor.IgnoreTypeLoadExceptions = false;
-
 ## Gotcha's
 - If you are interested in listening for ConfigurationEvent's you need to make sure your event listener is registered before you call SecurityConfigurator.Configure.
