@@ -10,6 +10,7 @@ No releases planned...
  - IoC-support for policies
  - AddPolicy\<TSecurityPolicy>
  - Improved areas-support using profiles
+ - Support for void actions
  - Support for ActionNameAttribute
  - Support for base-controllers
  - Custom and typed ISecurityContext
