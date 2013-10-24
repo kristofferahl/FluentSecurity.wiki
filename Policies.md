@@ -10,8 +10,11 @@ The user must be authenticated. Requires no specific role.
 ### DenyAuthenticatedAccessPolicy
 The user must be anonymous.
 
-### RequireRolePolicy
+### RequireAnyRolePolicy  _(v. 2.0.0+)_
 The user must be authenticated with one or more of the specified roles.
+
+### RequireRolePolicy
+Deprecated as of _v. 2.0.0_. Use RequireAnyRolePolicy instead!
 
 ### RequireAllRolesPolicy _(v. 1.3.0+)_
 The user must be authenticated with all of the specified roles.
