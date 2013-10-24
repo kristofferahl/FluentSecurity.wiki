@@ -2,7 +2,7 @@
 
 If you are new to FluentSecurity, you can find the [getting started guide](http://www.fluentsecurity.net/getting-started) on the [FluentSecurity website](http://www.fluentsecurity.net/).
 
-## Version 2.0+ (pre-release)
+## Version 2.0+
 [Documenation for v.2.0](wiki/Documentation-2.0)
 
 ## Version 1.0+
