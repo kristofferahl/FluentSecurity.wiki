@@ -1,5 +1,5 @@
 # Roadmap
-Below is a **rough roadmap** for 1.0+ and the 2.0+ releases. If you want to **help out** or add something to the list, please get in touch on twitter ([@kristofferahl](http://twitter.com/kristofferahl)) or through the website!
+Below is a **rough roadmap** for upcoming release. If you want to **help out** or add something to the list, please get in touch on twitter ([@kristofferahl](http://twitter.com/kristofferahl)) or through the website!
 
 [Add any feature requests or issues here](https://github.com/kristofferahl/FluentSecurity/issues)
 
