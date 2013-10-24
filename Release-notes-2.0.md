@@ -1,6 +1,4 @@
-# Future release notes for FluentSecurity 2.0
-
-**NOTE: These changes/features will not be available until version 2.0 is released.**
+# Release notes for FluentSecurity 2.0
 
 - ( **Fixed** ) Fixed issue with invariant culture (thanks to tsvayer).
 - ( **Fixed** ) Fixed issue with RequireRolePolicy and RequireAllRolesPolicy resolving roles 3 times/execution.
