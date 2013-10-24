@@ -1,5 +1,4 @@
 # Documentation 2.0
-*(Some of the features described in these documents are part of FluentSecurity v.2.0 and are only available as pre-release nuget packages)*
 
 If you are new to FluentSecurity, you can find the [getting started guide](http://www.fluentsecurity.net/getting-started) on the [FluentSecurity website](http://www.fluentsecurity.net/).
 
