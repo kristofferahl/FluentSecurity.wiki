@@ -1,9 +1,21 @@
 # Documentation
 
-If you are new to FluentSecurity, you can find the [getting started guide](http://www.fluentsecurity.net/getting-started) on the [FluentSecurity website](http://www.fluentsecurity.net/).
+If you are new to FluentSecurity, you can find the [getting started guide](http://www.fluentsecurity.net/getting-started) on the [FluentSecurity website](http://www.fluentsecurity.net/).   
+**Having trouble reading the docs?** Try [reading the docs on github](https://github.com/kristofferahl/FluentSecurity/wiki).
 
 ## Version 2.0+
-[Documenation for v.2.0](wiki/Documentation-2.0)
+* [Securing controllers](wiki/Securing-controllers)
+* [Policies](wiki/Policies)
+* [Custom policies](wiki/Custom-policies)
+* [Policy violation handlers](wiki/Policy-violation-handlers-2.0)
+* [Profiles](wiki/Profiles)
+* [Caching](wiki/Caching)
+* [SecurityContext](wiki/SecurityContext)
+* [Using FluentSecurity with an IoC container](wiki/IoC-container-integration)
+* [Testing - Verifying your configuration](wiki/Testing-2.0)
+* [Diagnostics](wiki/Diagnostics-2.0)
+
+[Release notes for FluentSecurity v.2.0+](wiki/Release-notes-2.0)
 
 ## Version 1.0+
 * [Policies](wiki/Policies)
@@ -12,13 +24,13 @@ If you are new to FluentSecurity, you can find the [getting started guide](http:
 * [Testing - Verifying your configuration](wiki/Testing)
 * [Diagnostics](wiki/Diagnostics)
 
-**Having trouble reading the docs?** Try [reading the docs on github](https://github.com/kristofferahl/FluentSecurity/wiki).
+[Release notes for FluentSecurity v.1.0+](wiki/Release-notes)
 
 ## The project
-* [Release notes for FluentSecurity v.2.0+](wiki/Release-notes-2.0)
-* [Release notes for FluentSecurity v.1.0+](wiki/Release-notes)
 * [Roadmap for FluentSecurity](wiki/Roadmap)
 * [Contributing to FluentSecurity](wiki/Contributing)
+* [FluentSecurity - Official NuGet feed](http://nuget.org/packages/FluentSecurity)
+* [FluentSecurity - Nightly builds NuGet feed](http://www.myget.org/gallery/fluentsecurity)
 
 ## Resources
 
