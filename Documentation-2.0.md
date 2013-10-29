@@ -1,4 +1,4 @@
-# Documentation
+# Documentation 2.0
 
 The documentation page for v.2.0 features have moved to the [wiki start page](../wiki)!
 
