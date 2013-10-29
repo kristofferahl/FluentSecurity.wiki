@@ -1,6 +1,4 @@
 # SecurityContext
-*(This feature will be introduced in v.2.0)*
-
 When a policy is enforced it is passed an instance of ISecurityContext. ISecurityContext contains information about the current state of things. Such as "Is the user authenticated?" and "What are the roles of the current user?".
 
 ## ISecurityContext.Data
