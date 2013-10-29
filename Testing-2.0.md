@@ -1,4 +1,4 @@
-*(Some of the features described in this document are part of FluentSecurity v.2.0 and are only available as pre-release nuget packages)*
+# Testing 2.0
 
 ## AssertAllActionsAreConfigured
 The easiest way of making sure you have configured security for all your controller actions is to use the AssertAllActionsAreConfigured method that is part of the ISecurityConfiguration interface. It will scan through all your assemblies and identify the controller action you have yet to configure.
