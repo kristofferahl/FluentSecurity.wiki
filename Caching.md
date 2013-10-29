@@ -1,5 +1,4 @@
 # Caching
-*(This feature will be introduced in v.2.0)*
 
 ## Warning, advanced feature ahead
 Caching is always dangerous water and it is really easy to get bitten by it. Make sure caching is something that you really need before you dip your toes in the water! Below is a checklist that can help you determine if you should take a swim or not.
