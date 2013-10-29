@@ -1,5 +1,3 @@
-*(Some of the features described in this document are part of FluentSecurity v.2.0 and are only available as pre-release nuget packages)*
-
 # Diagnostics
 Since the very early versions of FluentSecurity it has had the ability to help you get a good overview of your configuration using the WhatDoIHave method on ISecurityConfiguration. We've also added a [Glimpse](http://getglimpse.com/) plugin that will give you a super awesome overview of your configuration. Here's how it all works.
 
