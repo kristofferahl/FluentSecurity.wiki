@@ -1,6 +1,4 @@
 # Profiles
-*(This feature will be introduced in v.2.0)*
-
 As of v.2.0 we have greatly improved support for using FluentSecurity in MVC applications using areas. You no longer need to reference areas from your main application in order to the secure controllers. You can now do this using profiles.
 
 Profiles are simply a way for you to split your configuration in to multiple configurations and have them merged at runtime.
