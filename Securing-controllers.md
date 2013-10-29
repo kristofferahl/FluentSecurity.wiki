@@ -81,7 +81,7 @@ By default, only the calling assembly is scanned. If you need to scan a specific
 	ForActionsMatching(filter, assembly1, assembly2, assembly3)
 
 ## Async controllers
-As of version 2.0-beta1 we support securing async controllers with FluentSecurity.
+As of version 2.0 we support securing async controllers with FluentSecurity.
 
 ### APS.NET MVC 4
 If you are using MVC4 there are no extra steps you have to take in order for this to work.
