@@ -34,6 +34,10 @@ If you are new to FluentSecurity, you can find the [getting started guide](http:
 
 ## Resources
 
+### Sample applications
+* <https://github.com/kristofferahl/FluentSecurity/tree/master/SampleApplication>
+* <https://github.com/tiesont/CastleWindsorFluentSecurity> - [Thanks to Tieson Trowbridge](https://github.com/tiesont)
+
 ### Blog posts
 * [Securing an ASP.NET MVC Application using FluentSecurity](http://blog.mariusschulz.com/securing-an-aspnet-mvc-application-using-fluentsecurity)
 * [MVC3 Security: A Fluent Way](http://craigsdevspace.wordpress.com/2011/07/08/mvc3-security-a-fluent-way/)
