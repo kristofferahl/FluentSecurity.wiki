@@ -35,8 +35,8 @@ If you are new to FluentSecurity, you can find the [getting started guide](http:
 ## Resources
 
 ### Sample applications
-* <https://github.com/kristofferahl/FluentSecurity/tree/master/SampleApplication>
-* <https://github.com/tiesont/CastleWindsorFluentSecurity> - Thanks to [Tieson Trowbridge](https://github.com/tiesont)
+* An ASP.NET MVC4 sample site, using Castle Windsor for DI and FluentSecurity for authorization.   <https://github.com/tiesont/CastleWindsorFluentSecurity> - Thanks to [Tieson Trowbridge](https://github.com/tiesont)
+* Showing samples of various FluentSecurity concepts. <https://github.com/kristofferahl/FluentSecurity/tree/master/SampleApplication>
 
 ### Blog posts
 * [Securing an ASP.NET MVC Application using FluentSecurity](http://blog.mariusschulz.com/securing-an-aspnet-mvc-application-using-fluentsecurity)
