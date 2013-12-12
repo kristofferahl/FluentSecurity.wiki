@@ -1,7 +1,5 @@
 # Documentation
 
-Current build status: ![](http://build.dotnetmentor.se:8081/app/rest/builds/buildType:%28id:bt18%29/statusIcon)
-
 If you are new to FluentSecurity, you can find the [getting started guide](http://www.fluentsecurity.net/getting-started) on the [FluentSecurity website](http://www.fluentsecurity.net/).   
 **Having trouble reading the docs?** Try [reading the docs on github](https://github.com/kristofferahl/FluentSecurity/wiki).
 
