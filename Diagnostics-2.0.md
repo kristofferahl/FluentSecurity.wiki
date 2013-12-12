@@ -63,13 +63,13 @@ If you choose this option, you are in charge of making sure your listeners do no
 ### Disable/configure scanning of ISecurityEventListener's
 FluentSecurity will by default scan for ISecurityEventListener's when calling `SecurityConfigurator.Configure(...)`. This behavior can be disabled or changed in your application and tests using one of the two following options.
 
-**1) Disable scanning for ISecurityEventListener during config**
+**1) Disable scanning for ISecurityEventListener during config**   
 If you haven't registered any event listeners for diagnostics purposes and you are not using the Glimpse package for FluentSecurity you can safely disable event listener scanning.
 This is done by including the following line before your call to `SecurityConfigurator.Configure(...)`:
 
     SecurityDoctor.Current.ScanForEventListenersOnConfigure = false;
 
-**2) Override the assembly scanner options**
+**2) Override the assembly scanner options**   
 Before your call to `SecurityConfigurator.Configure(...)`, you can build up the assembly scanner used when scanning for event listeners. This could look something like this:
 
 ```
