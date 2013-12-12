@@ -60,5 +60,25 @@ The second way you can hook in to the pipeline is by implementing the ISecurityE
 
 If you choose this option, you are in charge of making sure your listeners do not produce any exceptions or slow down the application. You can choose to register the listener manually using `SecurityDoctor.Register(new FluentSecurityGlimpseEventListener());` or let FluentSecurity scan the application base directory for classes implementing the ISecurityEventListener interface using `SecurityDoctor.ScanForEventListeners();`.
 
+### Disable/configure scanning of ISecurityEventListener's
+FluentSecurity will by default scan for ISecurityEventListener's when calling `SecurityConfigurator.Configure(...)`. This behavior can be disabled or changed in your application and tests using one of the two following options.
+
+**1) Disable scanning for ISecurityEventListener during config**
+If you haven't registered any event listeners for diagnostics purposes and you are not using the Glimpse package for FluentSecurity you can safely disable event listener scanning.
+This is done by including the following line before your call to `SecurityConfigurator.Configure(...)`:
+
+    SecurityDoctor.Current.ScanForEventListenersOnConfigure = false;
+
+**2) Override the assembly scanner options**
+Before your call to `SecurityConfigurator.Configure(...)`, you can build up the assembly scanner used when scanning for event listeners. This could look something like this:
+
+```
+SecurityDoctor.Current.EventListenerScannerSetup = scan =>
+{
+	scan.ExcludeAssembly(file => Path.GetFileName(file).Equals("some_dll_toignore.dll"));
+	scan.AssembliesFromApplicationBaseDirectory();
+};
+```
+
 ## Gotcha's
 - If you are interested in listening for ConfigurationEvent's you need to make sure your event listener is registered before you call SecurityConfigurator.Configure.
