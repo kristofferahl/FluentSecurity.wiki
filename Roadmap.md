@@ -6,7 +6,7 @@ Below is a **rough roadmap** for upcoming releases. If you want to **help out** 
 ## 3.0.0
 - Support for ASP.NET WebApi
 - Bootstrapper packages for MVC and WebApi
-- More info coming soon
+- ...
 
 ## 2.0.0+
 - Updated diagnostics and debugging using the Glimpse plugin
